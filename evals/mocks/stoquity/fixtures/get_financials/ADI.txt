@@ -1,0 +1,280 @@
+{
+ "currency": "USD",
+ "standard": "US GAAP",
+ "source": "SEC EDGAR filings, CIK 6281",
+ "quarters": [
+  {
+   "period_start": "2026-08-02",
+   "period_end": "2026-10-31",
+   "filed": "2026-11-24",
+   "filing": {
+    "form": "10-K",
+    "accession": "0000006281-26-000089",
+    "url": "https://www.sec.gov/Archives/edgar/data/6281/000000628126000089/0000006281-26-000089-index.htm"
+   },
+   "revenue": 4373420000,
+   "revenue_yoy_pct": 42.17,
+   "net_income": 1650159000,
+   "operating_income": 1868514000,
+   "interest_expense": 107902000,
+   "eps_diluted": 3.380000000000001,
+   "operating_cash_flow": 2341030000,
+   "capex": 340233000,
+   "free_cash_flow": 2000797000,
+   "backlog": null
+  },
+  {
+   "period_start": "2026-05-03",
+   "period_end": "2026-08-01",
+   "filed": "2026-08-19",
+   "filing": {
+    "form": "10-Q",
+    "accession": "0000006281-26-000073",
+    "url": "https://www.sec.gov/Archives/edgar/data/6281/000000628126000073/0000006281-26-000073-index.htm"
+   },
+   "revenue": 4021899000,
+   "revenue_yoy_pct": 39.63,
+   "net_income": 1340090000,
+   "operating_income": 1612969000,
+   "interest_expense": 88728000,
+   "eps_diluted": 2.74,
+   "operating_cash_flow": 1603959000,
+   "capex": 145662000,
+   "free_cash_flow": 1458297000,
+   "backlog": null
+  },
+  {
+   "period_start": "2026-02-01",
+   "period_end": "2026-05-02",
+   "filed": "2026-05-20",
+   "filing": {
+    "form": "10-Q",
+    "accession": "0000006281-26-000052",
+    "url": "https://www.sec.gov/Archives/edgar/data/6281/000000628126000052/0000006281-26-000052-index.htm"
+   },
+   "revenue": 3623465000,
+   "revenue_yoy_pct": 37.25,
+   "net_income": 1176350000,
+   "operating_income": 1379680000,
+   "interest_expense": 87619000,
+   "eps_diluted": 2.4,
+   "operating_cash_flow": 872041000,
+   "capex": 137702000,
+   "free_cash_flow": 734339000,
+   "backlog": null
+  },
+  {
+   "period_start": "2025-11-02",
+   "period_end": "2026-01-31",
+   "filed": "2026-02-18",
+   "filing": {
+    "form": "10-Q",
+    "accession": "0000006281-26-000016",
+    "url": "https://www.sec.gov/Archives/edgar/data/6281/000000628126000016/0000006281-26-000016-index.htm"
+   },
+   "revenue": 3160263000,
+   "revenue_yoy_pct": 30.42,
+   "net_income": 830826000,
+   "operating_income": 997026000,
+   "interest_expense": 86345000,
+   "eps_diluted": 1.69,
+   "operating_cash_flow": 1368515000,
+   "capex": 109313000,
+   "free_cash_flow": 1259202000,
+   "backlog": null
+  },
+  {
+   "period_start": "2025-08-03",
+   "period_end": "2025-11-01",
+   "filed": "2026-11-24",
+   "filing": {
+    "form": "10-K",
+    "accession": "0000006281-26-000089",
+    "url": "https://www.sec.gov/Archives/edgar/data/6281/000000628126000089/0000006281-26-000089-index.htm"
+   },
+   "revenue": 3076117000,
+   "revenue_yoy_pct": 25.9,
+   "net_income": 787738000,
+   "operating_income": 945211000,
+   "interest_expense": 88157000,
+   "eps_diluted": 1.5899999999999994,
+   "operating_cash_flow": 1700810000,
+   "capex": 215153000,
+   "free_cash_flow": 1485657000,
+   "backlog": null
+  },
+  {
+   "period_start": "2025-05-04",
+   "period_end": "2025-08-02",
+   "filed": "2026-08-19",
+   "filing": {
+    "form": "10-Q",
+    "accession": "0000006281-26-000073",
+    "url": "https://www.sec.gov/Archives/edgar/data/6281/000000628126000073/0000006281-26-000073-index.htm"
+   },
+   "revenue": 2880348000,
+   "revenue_yoy_pct": 24.57,
+   "net_income": 518518000,
+   "operating_income": 818028000,
+   "interest_expense": 79592000,
+   "eps_diluted": 1.04,
+   "operating_cash_flow": 1165105000,
+   "capex": 79153000,
+   "free_cash_flow": 1085952000,
+   "backlog": null
+  },
+  {
+   "period_start": "2025-02-02",
+   "period_end": "2025-05-03",
+   "filed": "2026-05-20",
+   "filing": {
+    "form": "10-Q",
+    "accession": "0000006281-26-000052",
+    "url": "https://www.sec.gov/Archives/edgar/data/6281/000000628126000052/0000006281-26-000052-index.htm"
+   },
+   "revenue": 2640068000,
+   "revenue_yoy_pct": 22.28,
+   "net_income": 569770000,
+   "operating_income": 677944000,
+   "interest_expense": 74703000,
+   "eps_diluted": 1.14,
+   "operating_cash_flow": 819478000,
+   "capex": 90268000,
+   "free_cash_flow": 729210000,
+   "backlog": null
+  },
+  {
+   "period_start": "2024-11-03",
+   "period_end": "2025-02-01",
+   "filed": "2026-02-18",
+   "filing": {
+    "form": "10-Q",
+    "accession": "0000006281-26-000016",
+    "url": "https://www.sec.gov/Archives/edgar/data/6281/000000628126000016/0000006281-26-000016-index.htm"
+   },
+   "revenue": 2423174000,
+   "revenue_yoy_pct": -3.56,
+   "net_income": 391316000,
+   "operating_income": 491313000,
+   "interest_expense": 75264000,
+   "eps_diluted": 0.78,
+   "operating_cash_flow": 1126809000,
+   "capex": 148978000,
+   "free_cash_flow": 977831000,
+   "backlog": null
+  }
+ ],
+ "years": [
+  {
+   "period_end": "2026-10-31",
+   "filed": "2026-11-24",
+   "filing": {
+    "form": "10-K",
+    "accession": "0000006281-26-000089",
+    "url": "https://www.sec.gov/Archives/edgar/data/6281/000000628126000089/0000006281-26-000089-index.htm"
+   },
+   "revenue": 15179047000,
+   "revenue_yoy_pct": 37.74,
+   "net_income": 4997425000,
+   "operating_income": 5858189000,
+   "eps_diluted": 10.21,
+   "operating_cash_flow": 6185545000,
+   "capex": 732910000,
+   "free_cash_flow": 5452635000,
+   "buybacks": 3324371000,
+   "dividends": 2088489000,
+   "backlog": null
+  },
+  {
+   "period_end": "2025-11-01",
+   "filed": "2026-11-24",
+   "filing": {
+    "form": "10-K",
+    "accession": "0000006281-26-000089",
+    "url": "https://www.sec.gov/Archives/edgar/data/6281/000000628126000089/0000006281-26-000089-index.htm"
+   },
+   "revenue": 11019707000,
+   "revenue_yoy_pct": 16.89,
+   "net_income": 2267342000,
+   "operating_income": 2932496000,
+   "eps_diluted": 4.56,
+   "operating_cash_flow": 4812202000,
+   "capex": 533552000,
+   "free_cash_flow": 4278650000,
+   "buybacks": 2164638000,
+   "dividends": 1924413000,
+   "backlog": null
+  },
+  {
+   "period_end": "2024-11-02",
+   "filed": "2026-11-24",
+   "filing": {
+    "form": "10-K",
+    "accession": "0000006281-26-000089",
+    "url": "https://www.sec.gov/Archives/edgar/data/6281/000000628126000089/0000006281-26-000089-index.htm"
+   },
+   "revenue": 9427157000,
+   "revenue_yoy_pct": -23.39,
+   "net_income": 1635273000,
+   "operating_income": 2032798000,
+   "eps_diluted": 3.28,
+   "operating_cash_flow": 3852529000,
+   "capex": 730463000,
+   "free_cash_flow": 3122066000,
+   "buybacks": 615590000,
+   "dividends": 1795459000,
+   "backlog": null
+  },
+  {
+   "period_end": "2023-10-28",
+   "filed": "2025-11-25",
+   "filing": {
+    "form": "10-K",
+    "accession": "0000006281-25-000153",
+    "url": "https://www.sec.gov/Archives/edgar/data/6281/000000628125000153/0000006281-25-000153-index.htm"
+   },
+   "revenue": 12305539000,
+   "revenue_yoy_pct": 2.43,
+   "net_income": 3314579000,
+   "operating_income": 3823112000,
+   "eps_diluted": 6.55,
+   "operating_cash_flow": 4817634000,
+   "capex": 1261463000,
+   "free_cash_flow": 3556171000,
+   "buybacks": 2963955000,
+   "dividends": 1679106000,
+   "backlog": null
+  }
+ ],
+ "ratios": {
+  "as_of": "2026-10-31",
+  "revenue_ttm": 15179047000,
+  "net_income_ttm": 4997425000,
+  "free_cash_flow_ttm": 5452635000,
+  "operating_margin_pct": 38.59,
+  "net_margin_pct": 32.92,
+  "roe_pct": 14.76,
+  "pe": 33.81,
+  "ps": 11.13,
+  "fcf_yield_pct": 3.23,
+  "dividend_yield_pct": 1.23,
+  "total_debt": 12767501000,
+  "debt_as_of": "2026-10-31",
+  "net_debt": 7869047000,
+  "debt_to_equity": 0.38,
+  "interest_cover": 15.81
+ },
+ "restatements": [],
+ "checks": {
+  "faults": [],
+  "confirmed": [
+   "revenue",
+   "earnings per share",
+   "revenue (annual report)",
+   "net income (annual report)",
+   "earnings per share (annual report)"
+  ]
+ }
+}
+
+Source: Stoquity, record of 2026-12-07. https://stoquity.com/ledger/ADI. Research and education, not investment advice.

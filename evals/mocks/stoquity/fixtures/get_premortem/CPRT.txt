@@ -1,0 +1,99 @@
+{
+ "current": {
+  "written": "2026-11-22",
+  "rating_date": "2026-11-20",
+  "rating": "Neutral",
+  "author": {
+   "label": "Bridge"
+  },
+  "why_chosen": "Its probabilities for the next quarter (average 60%) were furthest from the other two models’.",
+  "headline": "Shares fall materially as rising costs compress margins while heavy yard spending yields minimal revenue growth.",
+  "most_likely": "Downside failure via the first attack on cost insulation is most plausible. The 2026-07-31 quarter—where revenue grew 2.4% to $1.15B while diluted EPS fell from $0.41 to $0.35—shows expense growth is already eroding profitability, not waiting on a future downturn.",
+  "attacks": [
+   {
+    "targets": "largely insulated from input-cost pressure",
+    "argument": "Shares do materially worse because cost pressure is already eroding profitability. In the quarter ended 2026-07-31, revenue grew 2.4% to $1.15B, yet diluted EPS dropped from $0.41 to $0.35. Costs are outpacing auction revenue, pushing the 35.4% operating margin toward the sub-33% cautious break condition.",
+    "watch": "Quarterly operating margin falling from 35.4% toward 33% even when quarterly revenue growth stays positive.",
+    "severity": "high"
+   },
+   {
+    "targets": "That spending is a rational competitive investment",
+    "argument": "Expanding physical yards while trailing revenue grows just 0.4% signals overbuilding, driving shares materially lower. Free cash flow of $1.3B already trails $1.5B net income, and 2026-07-31 free cash flow fell to $279M from $351M. As yard development lifts depreciation without matching volume, net income and the 16.2% return on equity decline.",
+    "watch": "Return on equity dropping below 16.2% while free cash flow continues trailing net income.",
+    "severity": "high"
+   },
+   {
+    "targets": "quarterly diluted EPS falls below $0.30 at any point",
+    "argument": "The cautious break condition is set too low to protect against downside at a 19.4x P/E and 4.4% free cash flow yield. Trailing revenue grew just 0.4% and 2026-07-31 EPS fell to $0.35 from $0.41. Waiting for $0.30 EPS locks in steep earnings deterioration and multiple compression on a stalled franchise.",
+    "watch": "Quarterly diluted EPS printing between $0.30 and $0.35 alongside year-on-year revenue growth stuck near 0.4% to 2.4%.",
+    "severity": "medium"
+   }
+  ]
+ },
+ "earlier": [
+  {
+   "written": "2026-11-22",
+   "rating_date": "2026-09-30",
+   "rating": "Positive",
+   "author": {
+    "label": "Compass"
+   },
+   "why_chosen": "It was the most skeptical of this company’s next quarter, averaging 47% across the open forecasts.",
+   "headline": "Revenue growth stalls below ten percent and free cash flow falls under $900M",
+   "most_likely": "The revenue growth attack is most likely because the provided quarterly data already shows 2.4%, 2.1%, -3.6%, and 0.7% year-over-year growth, meaning the sub-10% break condition triggered before the twelve-month forecast window even started.",
+   "attacks": [
+    {
+     "targets": "revenue growth decelerates below 10% in two consecutive reported quarters",
+     "argument": "The last four reported quarters show year-over-year growth of 2.4%, 2.1%, -3.6%, and 0.7%, all below the 10% threshold. The total-loss cycle has turned, breaking the franchise compounding thesis.",
+     "watch": "Quarterly revenue year-over-year growth percentages in upcoming earnings reports",
+     "severity": "high"
+    },
+    {
+     "targets": "free cash flow over the next twelve months prints below $900M",
+     "argument": "Recent quarterly free cash flow of $58M and $279M shows conversion collapsing, not temporary capex suppression. Trailing twelve-month free cash flow will drop below the $900M break level as stronger quarters roll off.",
+     "watch": "Trailing twelve-month free cash flow total in each quarterly filing",
+     "severity": "high"
+    },
+    {
+     "targets": "the undemanding earnings multiple tilt the evidence in the company's favor",
+     "argument": "At 19.4x earnings with growth already negative in one quarter and below 3% in others, the multiple is not undemanding. It re-rates lower as the 24.7% growth narrative fails.",
+     "watch": "Price to earnings ratio paired with revenue growth in future reports",
+     "severity": "medium"
+    }
+   ]
+  },
+  {
+   "written": "2026-11-22",
+   "rating_date": "2026-11-20",
+   "rating": "Positive",
+   "author": {
+    "label": "Compass"
+   },
+   "why_chosen": "It was the most skeptical of this company’s next quarter, averaging 47% across the open forecasts.",
+   "headline": "Revenue turns negative in two straight quarters, breaking the thesis",
+   "most_likely": "The revenue break condition is most likely because the January 2026 quarter already printed -3.6% y/y, and the thesis itself admits the two quarters since only 'lean toward blip'; one more negative print confirms structural decline.",
+   "attacks": [
+    {
+     "targets": "negative year-over-year in two consecutive quarterly reports",
+     "argument": "The January 2026 -3.6% decline was the opening act of a structural volume contraction, not a blip; the next two quarters printed negative y/y growth, triggering the stated break condition and invalidating the recovery narrative.",
+     "watch": "Year-over-year revenue growth in next two reports",
+     "severity": "high"
+    },
+    {
+     "targets": "operating margin drops below 32% in any single reported quarter",
+     "argument": "The 35.4% operating margin could not hold through the revenue stall; pricing discipline cracked and margin breached the 32% floor in a reported quarter, breaking the core margin story.",
+     "watch": "Operating margin in each upcoming quarterly report",
+     "severity": "high"
+    },
+    {
+     "targets": "free cash flow of $1.3B trails net income of $1.5B",
+     "argument": "The $200M FCF gap from land buying proved permanent rather than temporary; the drag compounded, eroding the 4.4% free cash flow yield that supported the 19.4x multiple at zero growth.",
+     "watch": "Free cash flow in the next quarterly reports",
+     "severity": "medium"
+    }
+   ]
+  }
+ ]
+}
+
+Source: Stoquity, record of 2026-12-07. https://stoquity.com/ledger/CPRT. Research and education, not investment advice.

@@ -1,0 +1,148 @@
+{
+ "version": "th-v1.0.0",
+ "dated": "2026-11-23",
+ "themes": [
+  {
+   "tag": "interest-rates",
+   "label": "Interest rates",
+   "definition": "The level or direction of interest rates, including net interest income and the cost of floating-rate debt."
+  },
+  {
+   "tag": "credit-conditions",
+   "label": "Credit conditions",
+   "definition": "Loan losses, defaults, credit spreads and the availability of credit to customers."
+  },
+  {
+   "tag": "tariffs-trade",
+   "label": "Tariffs and trade",
+   "definition": "Tariffs, trade restrictions, export controls and sourcing shifts caused by them."
+  },
+  {
+   "tag": "input-costs",
+   "label": "Input and commodity costs",
+   "definition": "The cost of raw materials, components, freight and other inputs."
+  },
+  {
+   "tag": "labor-costs",
+   "label": "Labor costs",
+   "definition": "Wages, staffing levels, unions and the cost of hiring."
+  },
+  {
+   "tag": "consumer-demand",
+   "label": "Consumer demand",
+   "definition": "Household spending, traffic, volumes and the health of the consumer."
+  },
+  {
+   "tag": "enterprise-it",
+   "label": "Enterprise IT spending",
+   "definition": "Business budgets for software, cloud, hardware and IT services."
+  },
+  {
+   "tag": "ai-capex",
+   "label": "AI capital spending",
+   "definition": "Spending on data centers, chips and infrastructure for artificial intelligence, by the company or its customers."
+  },
+  {
+   "tag": "government-budgets",
+   "label": "Government and defense budgets",
+   "definition": "Public spending, defense budgets, government contracts and reimbursement rates."
+  },
+  {
+   "tag": "regulation-litigation",
+   "label": "Regulation and litigation",
+   "definition": "Rules, regulators, lawsuits, investigations and fines."
+  },
+  {
+   "tag": "drug-pipeline",
+   "label": "Drug pipeline and approvals",
+   "definition": "Clinical trials, regulatory approvals, patent expiries and launches of medicines and devices."
+  },
+  {
+   "tag": "single-product",
+   "label": "A single product or title",
+   "definition": "Dependence on one product, drug, title, program or contract."
+  },
+  {
+   "tag": "customer-concentration",
+   "label": "Customer concentration",
+   "definition": "Dependence on a few large customers or partners."
+  },
+  {
+   "tag": "pricing-power",
+   "label": "Pricing power",
+   "definition": "The ability to raise prices or hold them, and price competition."
+  },
+  {
+   "tag": "margins",
+   "label": "Margins and operating leverage",
+   "definition": "Operating, gross or net margins, cost discipline and how profit grows with revenue."
+  },
+  {
+   "tag": "leverage-refinancing",
+   "label": "Leverage and refinancing",
+   "definition": "Debt levels, interest cover, refinancing and the balance sheet."
+  },
+  {
+   "tag": "cash-return",
+   "label": "Cash return",
+   "definition": "Buybacks, dividends and the cash available to fund them."
+  },
+  {
+   "tag": "mergers-disposals",
+   "label": "Mergers and disposals",
+   "definition": "Acquisitions, integration, spin-offs and sales of businesses."
+  },
+  {
+   "tag": "currency",
+   "label": "Currency",
+   "definition": "Exchange rates and their effect on reported results."
+  },
+  {
+   "tag": "energy-prices",
+   "label": "Energy prices",
+   "definition": "Oil, gas and power prices, as revenue or as cost."
+  },
+  {
+   "tag": "housing",
+   "label": "Housing",
+   "definition": "Home building, home sales, mortgages and home improvement."
+  },
+  {
+   "tag": "china",
+   "label": "China",
+   "definition": "Demand, supply, competition or policy in China."
+  },
+  {
+   "tag": "competition-share",
+   "label": "Competition and share",
+   "definition": "Market share, new entrants and competitive pressure."
+  },
+  {
+   "tag": "accounting",
+   "label": "Accounting and restatement",
+   "definition": "Accounting choices, one-off items, restatements and the quality of reported figures."
+  },
+  {
+   "tag": "management",
+   "label": "Management change",
+   "definition": "Changes of chief executive, leadership or strategy."
+  },
+  {
+   "tag": "growth",
+   "label": "Revenue growth",
+   "definition": "Whether revenue grows, holds or shrinks, where no more specific theme applies."
+  },
+  {
+   "tag": "cash-generation",
+   "label": "Cash generation",
+   "definition": "Free cash flow and cash conversion, where no more specific theme applies."
+  },
+  {
+   "tag": "valuation",
+   "label": "Valuation",
+   "definition": "The multiple the shares trade on, such as price to earnings or free cash flow yield."
+  }
+ ]
+}
+
+Source: Stoquity, record of 2026-11-23. https://stoquity.com. Research and education, not investment advice.

@@ -1,0 +1,102 @@
+{
+ "written": "2026-11-21",
+ "period_end": "2026-12-30",
+ "expected_by": "2027-02-22",
+ "items": [
+  {
+   "id": "CL-REV",
+   "metric": "revenue",
+   "statement": "Revenue for the quarter is at least $5.54B",
+   "comparator": ">=",
+   "threshold": 5540184753.458573,
+   "unit": "USD",
+   "period_end": "2026-12-30",
+   "basis": "the year-ago quarter ($5.23B) grown at the recent average rate of 5.9%",
+   "models": [
+    {
+     "label": "Atlas",
+     "probability": 52,
+     "reason": "Recent growth 4-8% y/y supports ~5.5B; macro/FX headwinds and tough comps create meaningful uncertainty around exact threshold."
+    },
+    {
+     "label": "Bridge",
+     "probability": 85,
+     "reason": "Revenue shows consistent sequential and y/y growth, aligning with or exceeding the average growth rate."
+    },
+    {
+     "label": "Compass",
+     "probability": 70,
+     "reason": "Recent y/y growth averaging ~6% and Q4 seasonality support reaching $5.54B, though sequential uplift is required."
+    }
+   ],
+   "mean": 69,
+   "spread": 33,
+   "status": "pending",
+   "resolution": null
+  },
+  {
+   "id": "CL-EPS",
+   "metric": "epsDiluted",
+   "statement": "Diluted earnings per share are above zero",
+   "comparator": ">",
+   "threshold": 0,
+   "unit": "USD/share",
+   "period_end": "2026-12-30",
+   "basis": "the year-ago quarter's $-0.04",
+   "models": [
+    {
+     "label": "Atlas",
+     "probability": 90,
+     "reason": "Q4 2025 EPS was an anomaly (-$0.04); prior Q4 2024 was $0.90; underlying earnings trend strongly positive."
+    },
+    {
+     "label": "Bridge",
+     "probability": 95,
+     "reason": "Negative EPS in Q4 2025 was an anomaly; company consistently posts strong positive earnings."
+    },
+    {
+     "label": "Compass",
+     "probability": 97,
+     "reason": "Only one negative quarter in eight, driven by one-time items; core earnings remain firmly positive."
+    }
+   ],
+   "mean": 94,
+   "spread": 7,
+   "status": "pending",
+   "resolution": null
+  },
+  {
+   "id": "CL-FCF",
+   "metric": "freeCashFlow",
+   "statement": "Free cash flow for the quarter is at least $1.28B",
+   "comparator": ">=",
+   "threshold": 1276000000,
+   "unit": "USD",
+   "period_end": "2026-12-30",
+   "basis": "the year-ago quarter's $1.28B",
+   "models": [
+    {
+     "label": "Atlas",
+     "probability": 42,
+     "reason": "Q4 FCF historically strong but matching exactly $1.28B is tough; recent quarters show variability; $1.28B is a high bar equal to prior year."
+    },
+    {
+     "label": "Bridge",
+     "probability": 70,
+     "reason": "Q4 is historically the strongest FCF quarter, and 2026 FCF has trended positively leading into Q4."
+    },
+    {
+     "label": "Compass",
+     "probability": 58,
+     "reason": "Q4 historically strong but matching prior year's $1.28B requires significant sequential improvement over Q3's $1.04B."
+    }
+   ],
+   "mean": 56.666666666666664,
+   "spread": 28,
+   "status": "pending",
+   "resolution": null
+  }
+ ]
+}
+
+Source: Stoquity, record of 2026-12-07. https://stoquity.com/ledger/CL. Research and education, not investment advice.

@@ -1,0 +1,77 @@
+{
+ "claim": "JPMorgan’s net income grew in each of the last four quarters",
+ "measures": [
+  {
+   "measure": "net_income",
+   "label": "quarterly net income",
+   "unit": "usd",
+   "readings": [
+    {
+     "period_end": "2026-09-30",
+     "filed": "2026-11-03",
+     "value": 15305000000,
+     "filing": {
+      "form": "10-Q",
+      "accession": "0001628280-26-069523",
+      "url": "https://www.sec.gov/Archives/edgar/data/19617/000162828026069523/0001628280-26-069523-index.htm"
+     }
+    },
+    {
+     "period_end": "2026-06-30",
+     "filed": "2026-08-06",
+     "value": 21155000000,
+     "filing": {
+      "form": "10-Q",
+      "accession": "0001628280-26-054343",
+      "url": "https://www.sec.gov/Archives/edgar/data/19617/000162828026054343/0001628280-26-054343-index.htm"
+     }
+    },
+    {
+     "period_end": "2026-03-31",
+     "filed": "2026-05-01",
+     "value": 16494000000,
+     "filing": {
+      "form": "10-Q",
+      "accession": "0001628280-26-029344",
+      "url": "https://www.sec.gov/Archives/edgar/data/19617/000162828026029344/0001628280-26-029344-index.htm"
+     }
+    },
+    {
+     "period_end": "2025-12-31",
+     "filed": "2026-02-13",
+     "value": 13025000000,
+     "filing": {
+      "form": "10-K",
+      "accession": "0001628280-26-008131",
+      "url": "https://www.sec.gov/Archives/edgar/data/19617/000162828026008131/0001628280-26-008131-index.htm"
+     }
+    },
+    {
+     "period_end": "2025-09-30",
+     "filed": "2026-11-03",
+     "value": 14393000000,
+     "filing": {
+      "form": "10-Q",
+      "accession": "0001628280-26-069523",
+      "url": "https://www.sec.gov/Archives/edgar/data/19617/000162828026069523/0001628280-26-069523-index.htm"
+     }
+    },
+    {
+     "period_end": "2025-06-30",
+     "filed": "2026-08-06",
+     "value": 14987000000,
+     "filing": {
+      "form": "10-Q",
+      "accession": "0001628280-26-054343",
+      "url": "https://www.sec.gov/Archives/edgar/data/19617/000162828026054343/0001628280-26-054343-index.htm"
+     }
+    }
+   ]
+  }
+ ],
+ "test": null,
+ "related_conditions": [],
+ "note": "Figures are from the company’s SEC filings, newest first, each with the date it was filed. They show what was reported, not whether the claim is fair: weigh them, quote them with their dates, and say what they do not cover."
+}
+
+Source: Stoquity, record of 2026-12-07. https://stoquity.com/ledger/JPM. Research and education, not investment advice.

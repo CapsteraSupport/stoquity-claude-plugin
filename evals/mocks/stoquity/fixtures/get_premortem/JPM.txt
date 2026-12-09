@@ -1,0 +1,68 @@
+{
+ "current": {
+  "written": "2026-11-22",
+  "rating_date": "2026-11-20",
+  "rating": "Positive",
+  "author": {
+   "label": "Atlas"
+  },
+  "why_chosen": "It was the most skeptical of this company’s next quarter, averaging 60% across the open forecasts.",
+  "headline": "Q2 2026 revenue spike reverses, exposing stalled organic growth and compressing the multiple",
+  "most_likely": "The Q2 2026 revenue spike rolling off the TTM window is most likely. Q3 2026 already confirmed the retreat to $50.17B. As Q2's outsized EPS of $7.70 exits the trailing calculation, ROE and earnings per share both compress, undermining the valuation anchor at 2.28× book.",
+  "attacks": [
+   {
+    "targets": "Q2 2026 revenue surge to $57.3B — fee and trading income that may not repeat",
+    "argument": "Q2 2026 at $57.35B was 15–17% above the surrounding quarters of ~$49–50B. Q3 2026 already fell back to $50.17B, confirming the spike was non-recurring. Strip Q2 out and trailing revenue growth collapses toward mid-single digits, destroying the 13.2% TTM growth narrative that anchors the Positive thesis.",
+    "watch": "Sequential quarterly revenue; two more quarters near $49–51B confirm the organic run rate never justified the upgraded view.",
+    "severity": "high"
+   },
+   {
+    "targets": "TTM ROE falls below 13% — strips the anchor from a 2.28× P/B multiple",
+    "argument": "Current ROE of 18.0% is elevated by the Q2 spike in earnings ($7.70 EPS). As that quarter rolls off the TTM window and is replaced by more normal quarters near $5.57 EPS, blended earnings shrink materially. A 2.28× book multiple is indefensible if ROE drops toward the 13% break condition, triggering the analyst's own step-down trigger.",
+    "watch": "TTM ROE each quarter; a print below 15% signals the 13% floor is in range within two quarters.",
+    "severity": "high"
+   },
+   {
+    "targets": "Credit costs at 1.01% leave earnings exposed to cycle normalization",
+    "argument": "Higher-for-longer rates compounding through consumer and commercial books can push provision ratios above 1.3% — the stated break condition. The thesis acknowledges this risk but prices it as orderly. A deterioration from 1.01% to 1.3%+ over two consecutive quarters would hit EPS directly while the multiple at 12.5× earnings already offers little cushion to absorb credit cost surprises.",
+    "watch": "Provision-for-credit-losses as a percentage of gross loans in Q4 2026 and Q1 2027 disclosures.",
+    "severity": "medium"
+   }
+  ]
+ },
+ "earlier": [
+  {
+   "written": "2026-11-22",
+   "rating_date": "2026-11-04",
+   "rating": "Neutral",
+   "author": {
+    "label": "Bridge"
+   },
+   "why_chosen": "Its probabilities for the next quarter (average 78%) were furthest from the other two models’.",
+   "headline": "Shares outperformed sharply as 12.5x earnings, 18.0% ROE, and strong revenue growth invalidated valuation concerns.",
+   "most_likely": "The valuation and return mismatch is most likely. A category leader generating 18.0% return on equity and 8.1% revenue growth did not stay at 12.5x earnings; the pullback to $310.53 created clear upside that broke the Neutral call.",
+   "attacks": [
+    {
+     "targets": "at 17.6× earnings it is above the typical 8–13× sector window",
+     "argument": "The stock did materially better than Neutral because valuation reset into a bargain. At $310.53, the price-to-earnings multiple sat at 12.5x—inside the 8–13x sector window—while return on equity reached 18.0%. Paying a standard bank multiple for superior returns triggered a powerful upward rerating.",
+     "watch": "Quarterly diluted EPS and return on equity holding near 18.0% against the 12.5x earnings multiple.",
+     "severity": "high"
+    },
+    {
+     "targets": "Revenue growth of 2.8% year-over-year is modest, leaving almost no runway",
+     "argument": "Shares outperformed as top-line momentum proved far stronger than 2.8%. In recent reported quarters, year-over-year revenue growth hit 7.1%, 10.0%, 27.7%, and 8.1%, reaching $50.17B on 2026-09-30. This persistent expansion provided ample runway for earnings growth and multiple expansion.",
+     "watch": "Year-over-year quarterly revenue growth sustaining the 7.1% to 10.0% pace rather than slowing toward 2.8%.",
+     "severity": "high"
+    },
+    {
+     "targets": "retraces roughly 20% or more toward current book value (around $281",
+     "argument": "The rating missed major upside by anchoring to an overly strict $281 entry point. When shares pulled back from $352.11 to $310.53, return on equity stood at 18.0%, well above the thesis figure of 15.7%. Buyers stepped in aggressively above $281 to capture those elevated returns.",
+     "watch": "Return on equity staying above the 15% break-condition threshold and closer to 18.0% while credit costs stay near 1.01%.",
+     "severity": "medium"
+    }
+   ]
+  }
+ ]
+}
+
+Source: Stoquity, record of 2026-12-07. https://stoquity.com/ledger/JPM. Research and education, not investment advice.

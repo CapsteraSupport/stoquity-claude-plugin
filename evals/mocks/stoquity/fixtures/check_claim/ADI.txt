@@ -1,0 +1,100 @@
+{
+ "claim": "Analog Devices’ revenue grew for two straight quarters",
+ "measures": [
+  {
+   "measure": "revenue_growth_yoy",
+   "label": "revenue growth against the same quarter a year earlier",
+   "unit": "pct",
+   "readings": [
+    {
+     "period_end": "2026-10-31",
+     "filed": "2026-11-24",
+     "value": 42.17,
+     "filing": {
+      "form": "10-K",
+      "accession": "0000006281-26-000089",
+      "url": "https://www.sec.gov/Archives/edgar/data/6281/000000628126000089/0000006281-26-000089-index.htm"
+     }
+    },
+    {
+     "period_end": "2026-08-01",
+     "filed": "2026-08-19",
+     "value": 39.63,
+     "filing": {
+      "form": "10-Q",
+      "accession": "0000006281-26-000073",
+      "url": "https://www.sec.gov/Archives/edgar/data/6281/000000628126000073/0000006281-26-000073-index.htm"
+     }
+    },
+    {
+     "period_end": "2026-05-02",
+     "filed": "2026-05-20",
+     "value": 37.25,
+     "filing": {
+      "form": "10-Q",
+      "accession": "0000006281-26-000052",
+      "url": "https://www.sec.gov/Archives/edgar/data/6281/000000628126000052/0000006281-26-000052-index.htm"
+     }
+    },
+    {
+     "period_end": "2026-01-31",
+     "filed": "2026-02-18",
+     "value": 30.42,
+     "filing": {
+      "form": "10-Q",
+      "accession": "0000006281-26-000016",
+      "url": "https://www.sec.gov/Archives/edgar/data/6281/000000628126000016/0000006281-26-000016-index.htm"
+     }
+    },
+    {
+     "period_end": "2025-11-01",
+     "filed": "2026-11-24",
+     "value": 25.9,
+     "filing": {
+      "form": "10-K",
+      "accession": "0000006281-26-000089",
+      "url": "https://www.sec.gov/Archives/edgar/data/6281/000000628126000089/0000006281-26-000089-index.htm"
+     }
+    },
+    {
+     "period_end": "2025-08-02",
+     "filed": "2026-08-19",
+     "value": 24.57,
+     "filing": {
+      "form": "10-Q",
+      "accession": "0000006281-26-000073",
+      "url": "https://www.sec.gov/Archives/edgar/data/6281/000000628126000073/0000006281-26-000073-index.htm"
+     }
+    }
+   ]
+  },
+  {
+   "measure": "revenue_growth_ttm",
+   "label": "growth in twelve-month revenue against the twelve months before",
+   "unit": "pct",
+   "readings": [
+    {
+     "period_end": "2026-10-31",
+     "filed": "2026-11-24",
+     "value": 37.74,
+     "filing": {
+      "form": "10-K",
+      "accession": "0000006281-26-000089",
+      "url": "https://www.sec.gov/Archives/edgar/data/6281/000000628126000089/0000006281-26-000089-index.htm"
+     }
+    }
+   ]
+  }
+ ],
+ "test": null,
+ "related_conditions": [
+  {
+   "quote": "revenue growth decelerates below 15% year-over-year in two consecutive quarters",
+   "state": "notMet",
+   "turns_to": "review"
+  }
+ ],
+ "note": "Figures are from the company’s SEC filings, newest first, each with the date it was filed. They show what was reported, not whether the claim is fair: weigh them, quote them with their dates, and say what they do not cover."
+}
+
+Source: Stoquity, record of 2026-12-07. https://stoquity.com/ledger/ADI. Research and education, not investment advice.

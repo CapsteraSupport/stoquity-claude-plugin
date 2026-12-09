@@ -1,0 +1,106 @@
+{
+ "claim": "Microsoft’s Azure revenue grew more than 30% last quarter",
+ "measures": [
+  {
+   "measure": "revenue_growth_yoy",
+   "label": "revenue growth against the same quarter a year earlier",
+   "unit": "pct",
+   "readings": [
+    {
+     "period_end": "2026-09-30",
+     "filed": "2026-10-28",
+     "value": 18.8,
+     "filing": {
+      "form": "10-Q",
+      "accession": "0001193125-26-436133",
+      "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526436133/0001193125-26-436133-index.htm"
+     }
+    },
+    {
+     "period_end": "2026-06-30",
+     "filed": "2026-07-29",
+     "value": 17.75,
+     "filing": {
+      "form": "10-K",
+      "accession": "0001193125-26-323660",
+      "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526323660/0001193125-26-323660-index.htm"
+     }
+    },
+    {
+     "period_end": "2026-03-31",
+     "filed": "2026-04-29",
+     "value": 18.3,
+     "filing": {
+      "form": "10-Q",
+      "accession": "0001193125-26-191507",
+      "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526191507/0001193125-26-191507-index.htm"
+     }
+    },
+    {
+     "period_end": "2025-12-31",
+     "filed": "2026-01-28",
+     "value": 16.72,
+     "filing": {
+      "form": "10-Q",
+      "accession": "0001193125-26-027207",
+      "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526027207/0001193125-26-027207-index.htm"
+     }
+    },
+    {
+     "period_end": "2025-09-30",
+     "filed": "2026-10-28",
+     "value": 18.43,
+     "filing": {
+      "form": "10-Q",
+      "accession": "0001193125-26-436133",
+      "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526436133/0001193125-26-436133-index.htm"
+     }
+    },
+    {
+     "period_end": "2025-06-30",
+     "filed": "2026-07-29",
+     "value": 18.1,
+     "filing": {
+      "form": "10-K",
+      "accession": "0001193125-26-323660",
+      "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526323660/0001193125-26-323660-index.htm"
+     }
+    }
+   ]
+  },
+  {
+   "measure": "revenue_growth_ttm",
+   "label": "growth in twelve-month revenue against the twelve months before",
+   "unit": "pct",
+   "readings": [
+    {
+     "period_end": "2026-09-30",
+     "filed": "2026-10-28",
+     "value": 17.91,
+     "filing": {
+      "form": "10-Q",
+      "accession": "0001193125-26-436133",
+      "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526436133/0001193125-26-436133-index.htm"
+     }
+    }
+   ]
+  }
+ ],
+ "test": {
+  "measure": "revenue_growth_yoy",
+  "comparator": "gt",
+  "threshold": 30,
+  "quarters": 1,
+  "result": "not met"
+ },
+ "related_conditions": [
+  {
+   "quote": "revenue growth decelerates below 12% for two consecutive reported quarters",
+   "state": "notMet",
+   "turns_to": "Cautious"
+  }
+ ],
+ "note": "Figures are from the company’s SEC filings, newest first, each with the date it was filed. They show what was reported, not whether the claim is fair: weigh them, quote them with their dates, and say what they do not cover."
+}
+
+Source: Stoquity, record of 2026-12-07. https://stoquity.com/ledger/MSFT. Research and education, not investment advice.

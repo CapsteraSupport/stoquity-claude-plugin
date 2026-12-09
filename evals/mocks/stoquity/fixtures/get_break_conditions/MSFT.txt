@@ -1,0 +1,148 @@
+{
+ "rating_date": "2026-11-20",
+ "rating": "Positive",
+ "extracted_by": {
+  "label": "Atlas"
+ },
+ "checked_at": "2026-11-23",
+ "summary": {
+  "met": 0,
+  "near": 0,
+  "notMet": 3,
+  "cannotCheck": 0,
+  "notCheckable": 0
+ },
+ "conditions": [
+  {
+   "id": "c1",
+   "quote": "revenue growth decelerates below 12% for two consecutive reported quarters",
+   "turns_to": "Cautious",
+   "join": "all",
+   "state": "notMet",
+   "met_at_issue": false,
+   "true_before_rating": false,
+   "reading": "revenue growth against the same quarter a year earlier 18.8% (quarter ending 2026-09-30), 17.7% (quarter ending 2026-06-30)",
+   "tests": [
+    {
+     "quote": "revenue growth decelerates below 12% for two consecutive reported quarters",
+     "measure": "revenue_growth_yoy",
+     "comparator": "lt",
+     "threshold": 12,
+     "window": {
+      "kind": "consecutive",
+      "quarters": 2
+     },
+     "state": "notMet",
+     "readings": [
+      {
+       "period_end": "2026-09-30",
+       "filed": "2026-10-28",
+       "value": 18.8045
+      },
+      {
+       "period_end": "2026-06-30",
+       "filed": "2026-07-29",
+       "value": 17.747
+      }
+     ],
+     "reason": null
+    }
+   ],
+   "themes": [
+    {
+     "tag": "growth",
+     "because": "revenue growth decelerates below 12%"
+    },
+    {
+     "tag": "enterprise-it",
+     "because": "investment cycle is extracting more than the business is producing"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "quote": "trailing-twelve-month free cash flow falls below $40 billion",
+   "turns_to": "Cautious",
+   "join": "all",
+   "state": "notMet",
+   "met_at_issue": false,
+   "true_before_rating": false,
+   "reading": "free cash flow over the last twelve months $59.96B (quarter ending 2026-09-30)",
+   "tests": [
+    {
+     "quote": "trailing-twelve-month free cash flow falls below $40 billion",
+     "measure": "fcf_ttm",
+     "comparator": "lt",
+     "threshold": 40000000000,
+     "window": {
+      "kind": "latest",
+      "quarters": 1
+     },
+     "state": "notMet",
+     "readings": [
+      {
+       "period_end": "2026-09-30",
+       "filed": "2026-10-28",
+       "value": 59957000000
+      }
+     ],
+     "reason": null
+    }
+   ],
+   "themes": [
+    {
+     "tag": "cash-generation",
+     "because": "investment cycle is extracting more than the business is producing in cash"
+    },
+    {
+     "tag": "ai-capex",
+     "because": "investment cycle is extracting more than the business is producing in cash"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "quote": "The view strengthens toward Conviction if trailing-twelve-month free cash flow recovers above $90 billion over any four reported quarters",
+   "turns_to": "Positive",
+   "join": "all",
+   "state": "notMet",
+   "met_at_issue": false,
+   "true_before_rating": false,
+   "reading": "free cash flow over the last twelve months $59.96B (quarter ending 2026-09-30)",
+   "tests": [
+    {
+     "quote": "trailing-twelve-month free cash flow recovers above $90 billion over any four reported quarters",
+     "measure": "fcf_ttm",
+     "comparator": "gt",
+     "threshold": 90000000000,
+     "window": {
+      "kind": "latest",
+      "quarters": 1
+     },
+     "state": "notMet",
+     "readings": [
+      {
+       "period_end": "2026-09-30",
+       "filed": "2026-10-28",
+       "value": 59957000000
+      }
+     ],
+     "reason": null
+    }
+   ],
+   "themes": [
+    {
+     "tag": "cash-generation",
+     "because": "earnings-to-cash conversion is normalizing"
+    },
+    {
+     "tag": "ai-capex",
+     "because": "investment cycle has peaked"
+    }
+   ]
+  }
+ ],
+ "not_checkable": []
+}
+
+Source: Stoquity, record of 2026-12-07. https://stoquity.com/ledger/MSFT. Research and education, not investment advice.

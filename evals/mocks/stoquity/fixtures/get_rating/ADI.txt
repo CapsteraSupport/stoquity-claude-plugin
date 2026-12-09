@@ -1,0 +1,10 @@
+{
+ "ticker": "ADI",
+ "name": "Analog Devices",
+ "sector": "Information Technology",
+ "rating": "Positive",
+ "rating_date": "2026-11-20",
+ "url": "https://stoquity.com/ledger/ADI"
+}
+
+Source: Stoquity, record of 2026-12-07. https://stoquity.com/ledger/ADI. Research and education, not investment advice.

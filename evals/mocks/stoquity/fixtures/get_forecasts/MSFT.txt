@@ -1,0 +1,133 @@
+{
+ "written": "2026-11-21",
+ "period_end": "2026-12-30",
+ "expected_by": "2027-01-27",
+ "items": [
+  {
+   "id": "MSFT-REV",
+   "metric": "revenue",
+   "statement": "Revenue for the quarter is at least $95.8B",
+   "comparator": ">=",
+   "threshold": 95814043786.56367,
+   "unit": "USD",
+   "period_end": "2026-12-30",
+   "basis": "the year-ago quarter ($81.3B) grown at the recent average rate of 17.9%",
+   "models": [
+    {
+     "label": "Atlas",
+     "probability": 72,
+     "reason": "Trend supports ~18% growth; $81.3B×1.179=$95.8B is right at consensus; execution risk keeps confidence moderate."
+    },
+    {
+     "label": "Bridge",
+     "probability": 90,
+     "reason": "Consistent strong revenue growth, with the target growth rate being in line with recent performance."
+    },
+    {
+     "label": "Compass",
+     "probability": 85,
+     "reason": "Recent y/y growth averages ~18%, exceeding the 17.9% threshold; revenue trending above $96B."
+    }
+   ],
+   "mean": 82.33333333333333,
+   "spread": 18,
+   "status": "pending",
+   "resolution": null
+  },
+  {
+   "id": "MSFT-EPS",
+   "metric": "epsDiluted",
+   "statement": "Diluted earnings per share are at least $5.16",
+   "comparator": ">=",
+   "threshold": 5.16,
+   "unit": "USD/share",
+   "period_end": "2026-12-30",
+   "basis": "the year-ago quarter's $5.16",
+   "models": [
+    {
+     "label": "Atlas",
+     "probability": 68,
+     "reason": "Year-ago $5.16 was a strong quarter; recent EPS trend improving but December seasonality and cost pressure add uncertainty."
+    },
+    {
+     "label": "Bridge",
+     "probability": 75,
+     "reason": "EPS grew significantly y/y in the prior Q2, and the Dec quarter typically sees strong sequential growth."
+    },
+    {
+     "label": "Compass",
+     "probability": 80,
+     "reason": "December quarter seasonally strongest; y/y EPS growth ~32% in recent quarters easily clears $5.16."
+    }
+   ],
+   "mean": 74.33333333333333,
+   "spread": 12,
+   "status": "pending",
+   "resolution": null
+  },
+  {
+   "id": "MSFT-FCF",
+   "metric": "freeCashFlow",
+   "statement": "Free cash flow for the quarter is at least $5.88B",
+   "comparator": ">=",
+   "threshold": 5882000000,
+   "unit": "USD",
+   "period_end": "2026-12-30",
+   "basis": "the year-ago quarter's $5.88B",
+   "models": [
+    {
+     "label": "Atlas",
+     "probability": 82,
+     "reason": "Year-ago $5.88B was an unusually low bar for December; most quarters far exceed it, making this easily achievable."
+    },
+    {
+     "label": "Bridge",
+     "probability": 95,
+     "reason": "The threshold is the year-ago quarter's FCF, which was seasonally the lowest, an easy bar to meet."
+    },
+    {
+     "label": "Compass",
+     "probability": 95,
+     "reason": "FCF has exceeded $15B for three straight quarters; $5.88B threshold is far below current run-rate."
+    }
+   ],
+   "mean": 90.66666666666667,
+   "spread": 13,
+   "status": "pending",
+   "resolution": null
+  },
+  {
+   "id": "MSFT-BKL",
+   "metric": "backlog",
+   "statement": "Backlog at the end of the quarter is at least $683.0B",
+   "comparator": ">=",
+   "threshold": 683000000000,
+   "unit": "USD",
+   "period_end": "2026-12-30",
+   "basis": "the latest reported backlog, at 2026-09-30",
+   "models": [
+    {
+     "label": "Atlas",
+     "probability": 55,
+     "reason": "Backlog has been volatile; latest $683B matches prior quarter's $684B plateau, so growth beyond $683B is uncertain near-term."
+    },
+    {
+     "label": "Bridge",
+     "probability": 70,
+     "reason": "Backlog has shown strong overall growth, despite a minor dip last quarter, making maintaining this level likely."
+    },
+    {
+     "label": "Compass",
+     "probability": 60,
+     "reason": "Backlog flattened at $683B after recent jump; uncertain if it holds or grows next quarter."
+    }
+   ],
+   "mean": 61.666666666666664,
+   "spread": 15,
+   "status": "pending",
+   "resolution": null
+  }
+ ]
+}
+
+Source: Stoquity, record of 2026-12-07. https://stoquity.com/ledger/MSFT. Research and education, not investment advice.

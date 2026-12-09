@@ -1,0 +1,197 @@
+{
+ "ticker": "MSFT",
+ "name": "Microsoft Corporation",
+ "exchange": null,
+ "sector": "Information Technology",
+ "industry": "Services-Prepackaged Software",
+ "cik": 789019,
+ "coverage": "rated",
+ "profile": {
+  "headquarters": "Redmond, WA",
+  "incorporated": "WA",
+  "fiscal_year_end": "06-30",
+  "sic": "Services-Prepackaged Software"
+ },
+ "market_value": 3340000000000,
+ "rating": {
+  "rating": "Positive",
+  "conviction": "high",
+  "date": "2026-11-20",
+  "thesis": "Microsoft is a rare compound of near-19% revenue growth, 47% operating margins, and deep platform durability — trading at a P/E of 25x that sits toward the lower boundary of what software franchises of comparable quality have historically commanded. Every reported quarter in the record lands between 16.7% and 18.8% year-over-year revenue growth; the most recent period is the fastest in the set. That consistency on a $346 billion revenue base reflects genuine demand breadth, not a narrow product cycle. The reservation is cash: a trailing free-cash-flow yield of 1.7% and a gap of more than $80 billion between reported net income and free cash flow suggest that investment outflows — consistent with a large-scale capital spending program, though not fully characterizable from the revenue-line figures alone — are consuming a material share of earnings before they reach shareholders. That tension is observable quarter by quarter: the September 2026 period generated $18.6 billion in free cash, 27% below the same quarter a year earlier, even as revenue grew nearly 19%. The December 2025 quarter registered just $5.9 billion. The bull case does not require ignoring this spend; it requires believing it is productive — that cloud and AI-monetization revenue will eventually outgrow the investment cycle, at which point a compressed free-cash-flow yield re-rates sharply. On the evidence available — uninterrupted double-digit growth, expanding margins at extraordinary scale, and a valuation that is simply not aggressive for this quality of franchise — the view is Positive.",
+  "breaks_if": "The Positive view weakens toward Cautious if revenue growth decelerates below 12% for two consecutive reported quarters, or if trailing-twelve-month free cash flow falls below $40 billion — either would indicate the investment cycle is extracting more than the business is producing in cash, with no near-term normalization in sight. The view strengthens toward Conviction if trailing-twelve-month free cash flow recovers above $90 billion over any four reported quarters, confirming the investment cycle has peaked and earnings-to-cash conversion is normalizing.",
+  "issued": 6,
+  "second_check": null
+ },
+ "break_conditions": {
+  "rating_date": "2026-11-20",
+  "rating": "Positive",
+  "extracted_by": {
+   "label": "Atlas"
+  },
+  "checked_at": "2026-11-23",
+  "summary": {
+   "met": 0,
+   "near": 0,
+   "notMet": 3,
+   "cannotCheck": 0,
+   "notCheckable": 0
+  },
+  "conditions": [
+   {
+    "id": "c1",
+    "quote": "revenue growth decelerates below 12% for two consecutive reported quarters",
+    "turns_to": "Cautious",
+    "join": "all",
+    "state": "notMet",
+    "met_at_issue": false,
+    "true_before_rating": false,
+    "reading": "revenue growth against the same quarter a year earlier 18.8% (quarter ending 2026-09-30), 17.7% (quarter ending 2026-06-30)",
+    "tests": [
+     {
+      "quote": "revenue growth decelerates below 12% for two consecutive reported quarters",
+      "measure": "revenue_growth_yoy",
+      "comparator": "lt",
+      "threshold": 12,
+      "window": {
+       "kind": "consecutive",
+       "quarters": 2
+      },
+      "state": "notMet",
+      "readings": [
+       {
+        "period_end": "2026-09-30",
+        "filed": "2026-10-28",
+        "value": 18.8045
+       },
+       {
+        "period_end": "2026-06-30",
+        "filed": "2026-07-29",
+        "value": 17.747
+       }
+      ],
+      "reason": null
+     }
+    ],
+    "themes": [
+     {
+      "tag": "growth",
+      "because": "revenue growth decelerates below 12%"
+     },
+     {
+      "tag": "enterprise-it",
+      "because": "investment cycle is extracting more than the business is producing"
+     }
+    ]
+   },
+   {
+    "id": "c2",
+    "quote": "trailing-twelve-month free cash flow falls below $40 billion",
+    "turns_to": "Cautious",
+    "join": "all",
+    "state": "notMet",
+    "met_at_issue": false,
+    "true_before_rating": false,
+    "reading": "free cash flow over the last twelve months $59.96B (quarter ending 2026-09-30)",
+    "tests": [
+     {
+      "quote": "trailing-twelve-month free cash flow falls below $40 billion",
+      "measure": "fcf_ttm",
+      "comparator": "lt",
+      "threshold": 40000000000,
+      "window": {
+       "kind": "latest",
+       "quarters": 1
+      },
+      "state": "notMet",
+      "readings": [
+       {
+        "period_end": "2026-09-30",
+        "filed": "2026-10-28",
+        "value": 59957000000
+       }
+      ],
+      "reason": null
+     }
+    ],
+    "themes": [
+     {
+      "tag": "cash-generation",
+      "because": "investment cycle is extracting more than the business is producing in cash"
+     },
+     {
+      "tag": "ai-capex",
+      "because": "investment cycle is extracting more than the business is producing in cash"
+     }
+    ]
+   },
+   {
+    "id": "c3",
+    "quote": "The view strengthens toward Conviction if trailing-twelve-month free cash flow recovers above $90 billion over any four reported quarters",
+    "turns_to": "Positive",
+    "join": "all",
+    "state": "notMet",
+    "met_at_issue": false,
+    "true_before_rating": false,
+    "reading": "free cash flow over the last twelve months $59.96B (quarter ending 2026-09-30)",
+    "tests": [
+     {
+      "quote": "trailing-twelve-month free cash flow recovers above $90 billion over any four reported quarters",
+      "measure": "fcf_ttm",
+      "comparator": "gt",
+      "threshold": 90000000000,
+      "window": {
+       "kind": "latest",
+       "quarters": 1
+      },
+      "state": "notMet",
+      "readings": [
+       {
+        "period_end": "2026-09-30",
+        "filed": "2026-10-28",
+        "value": 59957000000
+       }
+      ],
+      "reason": null
+     }
+    ],
+    "themes": [
+     {
+      "tag": "cash-generation",
+      "because": "earnings-to-cash conversion is normalizing"
+     },
+     {
+      "tag": "ai-capex",
+      "because": "investment cycle has peaked"
+     }
+    ]
+   }
+  ],
+  "not_checkable": []
+ },
+ "key_figures": {
+  "revenue_ttm": 346445000000,
+  "free_cash_flow_ttm": 59957000000,
+  "operating_margin_pct": 47.1,
+  "net_margin_pct": 41.17,
+  "pe": 23.43,
+  "as_of": "2026-09-30"
+ },
+ "themes": {
+  "ai-capex": 11,
+  "cash-generation": 10,
+  "enterprise-it": 5,
+  "growth": 5,
+  "margins": 2,
+  "accounting": 1,
+  "valuation": 1
+ },
+ "counts": {
+  "entries": 20,
+  "quarters": 8,
+  "open_forecasts": 4,
+  "record_faults": 0
+ },
+ "url": "https://stoquity.com/ledger/MSFT"
+}
+
+Source: Stoquity, record of 2026-12-07. https://stoquity.com/ledger/MSFT. Research and education, not investment advice.

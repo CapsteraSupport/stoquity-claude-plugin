@@ -1,0 +1,101 @@
+{
+ "rating_date": "2026-11-20",
+ "rating": "Neutral",
+ "extracted_by": {
+  "label": "Atlas"
+ },
+ "checked_at": "2026-11-23",
+ "summary": {
+  "met": 1,
+  "near": 0,
+  "notMet": 0,
+  "cannotCheck": 1,
+  "notCheckable": 0
+ },
+ "conditions": [
+  {
+   "id": "c1",
+   "quote": "The Neutral call shifts Positive if operating margin recovers to 17% or above for two consecutive reported quarters",
+   "turns_to": "Positive",
+   "join": "all",
+   "state": "met",
+   "met_at_issue": true,
+   "true_before_rating": false,
+   "reading": "quarterly operating margin 20.3% (quarter ending 2026-09-30), 19.0% (quarter ending 2026-06-30)",
+   "tests": [
+    {
+     "quote": "operating margin recovers to 17% or above for two consecutive reported quarters",
+     "measure": "operating_margin",
+     "comparator": "gte",
+     "threshold": 17,
+     "window": {
+      "kind": "consecutive",
+      "quarters": 2
+     },
+     "state": "met",
+     "readings": [
+      {
+       "period_end": "2026-09-30",
+       "filed": "2026-10-30",
+       "value": 20.2645
+      },
+      {
+       "period_end": "2026-06-30",
+       "filed": "2026-07-31",
+       "value": 18.9517
+      }
+     ],
+     "reason": null
+    }
+   ],
+   "themes": [
+    {
+     "tag": "margins",
+     "because": "operating margin recovers to 17% or above"
+    },
+    {
+     "tag": "accounting",
+     "because": "Q4 2025 charges were genuinely non-recurring"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "quote": "It shifts Cautious if year-over-year revenue growth falls below 2% in any two of the next three quarterly prints",
+   "turns_to": "Cautious",
+   "join": "all",
+   "state": "cannotCheck",
+   "met_at_issue": false,
+   "true_before_rating": false,
+   "reading": "revenue growth against the same quarter a year earlier: waiting for the first report filed after the rating",
+   "tests": [
+    {
+     "quote": "year-over-year revenue growth falls below 2% in any two of the next three quarterly prints",
+     "measure": "revenue_growth_yoy",
+     "comparator": "lt",
+     "threshold": 2,
+     "window": {
+      "kind": "latest",
+      "quarters": 1
+     },
+     "state": "cannotCheck",
+     "readings": [],
+     "reason": "waiting for the first report filed after the rating"
+    }
+   ],
+   "themes": [
+    {
+     "tag": "growth",
+     "because": "year-over-year revenue growth falls below 2%"
+    },
+    {
+     "tag": "consumer-demand",
+     "because": "mid-2026 acceleration has fully reversed and the top-line step-up was not durable"
+    }
+   ]
+  }
+ ],
+ "not_checkable": []
+}
+
+Source: Stoquity, record of 2026-12-07. https://stoquity.com/ledger/CL. Research and education, not investment advice.

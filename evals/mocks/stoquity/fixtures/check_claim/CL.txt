@@ -1,0 +1,116 @@
+{
+ "claim": "Colgate’s operating margin is above 20%",
+ "measures": [
+  {
+   "measure": "operating_margin",
+   "label": "quarterly operating margin",
+   "unit": "pct",
+   "readings": [
+    {
+     "period_end": "2026-09-30",
+     "filed": "2026-10-30",
+     "value": 20.26,
+     "filing": {
+      "form": "10-Q",
+      "accession": "0000021665-26-000048",
+      "url": "https://www.sec.gov/Archives/edgar/data/21665/000002166526000048/0000021665-26-000048-index.htm"
+     }
+    },
+    {
+     "period_end": "2026-06-30",
+     "filed": "2026-07-31",
+     "value": 18.95,
+     "filing": {
+      "form": "10-Q",
+      "accession": "0000021665-26-000042",
+      "url": "https://www.sec.gov/Archives/edgar/data/21665/000002166526000042/0000021665-26-000042-index.htm"
+     }
+    },
+    {
+     "period_end": "2026-03-31",
+     "filed": "2026-05-01",
+     "value": 18.11,
+     "filing": {
+      "form": "10-Q",
+      "accession": "0000021665-26-000023",
+      "url": "https://www.sec.gov/Archives/edgar/data/21665/000002166526000023/0000021665-26-000023-index.htm"
+     }
+    },
+    {
+     "period_end": "2025-12-31",
+     "filed": "2026-02-23",
+     "value": 1.76,
+     "filing": {
+      "form": "10-K",
+      "accession": "0000021665-26-000006",
+      "url": "https://www.sec.gov/Archives/edgar/data/21665/000002166526000006/0000021665-26-000006-index.htm"
+     }
+    },
+    {
+     "period_end": "2025-09-30",
+     "filed": "2026-10-30",
+     "value": 20.64,
+     "filing": {
+      "form": "10-Q",
+      "accession": "0000021665-26-000048",
+      "url": "https://www.sec.gov/Archives/edgar/data/21665/000002166526000048/0000021665-26-000048-index.htm"
+     }
+    },
+    {
+     "period_end": "2025-06-30",
+     "filed": "2026-07-31",
+     "value": 21.14,
+     "filing": {
+      "form": "10-Q",
+      "accession": "0000021665-26-000042",
+      "url": "https://www.sec.gov/Archives/edgar/data/21665/000002166526000042/0000021665-26-000042-index.htm"
+     }
+    }
+   ]
+  },
+  {
+   "measure": "operating_margin_ttm",
+   "label": "operating margin over the last twelve months",
+   "unit": "pct",
+   "readings": [
+    {
+     "period_end": "2026-09-30",
+     "filed": "2026-10-30",
+     "value": 14.85,
+     "filing": {
+      "form": "10-Q",
+      "accession": "0000021665-26-000048",
+      "url": "https://www.sec.gov/Archives/edgar/data/21665/000002166526000048/0000021665-26-000048-index.htm"
+     }
+    },
+    {
+     "period_end": "2025-09-30",
+     "filed": "2026-10-30",
+     "value": 21.29,
+     "filing": {
+      "form": "10-Q",
+      "accession": "0000021665-26-000048",
+      "url": "https://www.sec.gov/Archives/edgar/data/21665/000002166526000048/0000021665-26-000048-index.htm"
+     }
+    }
+   ]
+  }
+ ],
+ "test": {
+  "measure": "operating_margin",
+  "comparator": "gt",
+  "threshold": 20,
+  "quarters": 1,
+  "result": "met"
+ },
+ "related_conditions": [
+  {
+   "quote": "The Neutral call shifts Positive if operating margin recovers to 17% or above for two consecutive reported quarters",
+   "state": "met",
+   "turns_to": "Positive"
+  }
+ ],
+ "note": "Figures are from the company’s SEC filings, newest first, each with the date it was filed. They show what was reported, not whether the claim is fair: weigh them, quote them with their dates, and say what they do not cover."
+}
+
+Source: Stoquity, record of 2026-12-07. https://stoquity.com/ledger/CL. Research and education, not investment advice.

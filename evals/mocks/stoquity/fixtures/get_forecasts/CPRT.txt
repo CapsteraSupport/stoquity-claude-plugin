@@ -1,0 +1,102 @@
+{
+ "written": "2026-11-21",
+ "period_end": "2026-10-30",
+ "expected_by": "2026-11-23",
+ "items": [
+  {
+   "id": "CPRT-REV",
+   "metric": "revenue",
+   "statement": "Revenue for the quarter is at least $1.16B",
+   "comparator": ">=",
+   "threshold": 1159816941.5989347,
+   "unit": "USD",
+   "period_end": "2026-10-30",
+   "basis": "the year-ago quarter ($1.16B) grown at the recent average rate of 0.4%",
+   "models": [
+    {
+     "label": "Atlas",
+     "probability": 52,
+     "reason": "Recent y/y growth has decelerated sharply; year-ago base is $1.16B, slight growth plausible but momentum is weak."
+    },
+    {
+     "label": "Bridge",
+     "probability": 80,
+     "reason": "Recent y/y revenue growth has been positive, and the current 'high conviction' call suggests continued strength."
+    },
+    {
+     "label": "Compass",
+     "probability": 58,
+     "reason": "Recent y/y growth averaged near 0.4% but includes negative quarter; flat-to-slight growth likely."
+    }
+   ],
+   "mean": 63.333333333333336,
+   "spread": 28,
+   "status": "pending",
+   "resolution": null
+  },
+  {
+   "id": "CPRT-EPS",
+   "metric": "epsDiluted",
+   "statement": "Diluted earnings per share are at least $0.41",
+   "comparator": ">=",
+   "threshold": 0.41,
+   "unit": "USD/share",
+   "period_end": "2026-10-30",
+   "basis": "the year-ago quarter's $0.41",
+   "models": [
+    {
+     "label": "Atlas",
+     "probability": 48,
+     "reason": "EPS flat or declining trend y/y recently; matching $0.41 from year-ago quarter is uncertain given slowing revenue growth."
+    },
+    {
+     "label": "Bridge",
+     "probability": 60,
+     "reason": "EPS has been volatile; the prior quarter was low, but the positive call implies recovery to meet year-ago figures."
+    },
+    {
+     "label": "Compass",
+     "probability": 42,
+     "reason": "Recent EPS prints mostly below $0.41 with high volatility; matching year-ago level uncertain."
+    }
+   ],
+   "mean": 50,
+   "spread": 18,
+   "status": "pending",
+   "resolution": null
+  },
+  {
+   "id": "CPRT-FCF",
+   "metric": "freeCashFlow",
+   "statement": "Free cash flow for the quarter is at least $0.43B",
+   "comparator": ">=",
+   "threshold": 427211000,
+   "unit": "USD",
+   "period_end": "2026-10-30",
+   "basis": "the year-ago quarter's $0.43B",
+   "models": [
+    {
+     "label": "Atlas",
+     "probability": 42,
+     "reason": "FCF is lumpy; year-ago $0.43B was relatively high, and recent quarters show variability, making this threshold harder to clear."
+    },
+    {
+     "label": "Bridge",
+     "probability": 40,
+     "reason": "Free cash flow is highly volatile and past October quarters show inconsistent performance around this target."
+    },
+    {
+     "label": "Compass",
+     "probability": 40,
+     "reason": "FCF highly variable across recent quarters ranging $0.06B-$0.50B; $0.43B above recent $0.28B print."
+    }
+   ],
+   "mean": 40.666666666666664,
+   "spread": 2,
+   "status": "pending",
+   "resolution": null
+  }
+ ]
+}
+
+Source: Stoquity, record of 2026-12-07. https://stoquity.com/ledger/CPRT. Research and education, not investment advice.

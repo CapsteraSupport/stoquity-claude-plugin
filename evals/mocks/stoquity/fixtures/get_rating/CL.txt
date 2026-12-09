@@ -1,0 +1,10 @@
+{
+ "ticker": "CL",
+ "name": "Colgate-Palmolive",
+ "sector": "Consumer Staples",
+ "rating": "Neutral",
+ "rating_date": "2026-11-20",
+ "url": "https://stoquity.com/ledger/CL"
+}
+
+Source: Stoquity, record of 2026-12-07. https://stoquity.com/ledger/CL. Research and education, not investment advice.

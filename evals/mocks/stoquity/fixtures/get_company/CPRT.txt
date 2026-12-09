@@ -1,0 +1,185 @@
+{
+ "ticker": "CPRT",
+ "name": "Copart",
+ "exchange": "NASDAQ",
+ "sector": "Industrials",
+ "industry": "Diversified Support Services",
+ "cik": 900075,
+ "coverage": "rated",
+ "profile": {
+  "headquarters": "Dallas, TX",
+  "incorporated": "DE",
+  "fiscal_year_end": "07-31",
+  "sic": "Retail-Auto Dealers & Gasoline Stations"
+ },
+ "market_value": 26300000000,
+ "rating": {
+  "rating": "Neutral",
+  "conviction": "moderate",
+  "date": "2026-11-20",
+  "thesis": "Copart runs one of the most profitable networks in industrials — a 35.4% operating margin and a 31.8% net margin reflect a structurally advantaged auction platform for salvage vehicles that is genuinely difficult to replicate and largely insulated from input-cost pressure. The concern at this stage is not the quality of the business but the trajectory of its growth. Revenue expanded just 0.4% over the trailing twelve months, a sharp step down from the 7.5% and 5.2% gains logged a year earlier, and the January 2026 quarter actually contracted 3.6% year-on-year. The two most recent periods show a tentative revival — 2.1% and then 2.4% — but most-recent-quarter diluted EPS of $0.35 compares unfavorably with the $0.41 printed in the equivalent prior-year quarter, so the earnings line has not yet caught up with the narrative of recovery. Free cash flow of $1.3B trails net income of $1.5B; for a business that requires expanding physical yards and land holdings to grow its network, the most likely driver is a capex cycle running ahead of depreciation — yard development absorbs cash that the income statement does not fully capture. That spending is a rational competitive investment, but it means reported free cash flow modestly understates the ongoing capital requirement even as net income modestly overstates near-term cash conversion. A trailing P/E near 20x and a 4.4% free cash flow yield are consistent with a quality franchise and are arguably not demanding given the margin profile; the obstacle to paying up further is that revenue growth needs to demonstrate a durable recovery before the multiple looks like a bargain rather than a fair price. At today's figures the evidence supports neither a step up nor a step down: the business is durable, the valuation is full, and the growth outlook is unresolved.",
+  "breaks_if": "Turns Positive if revenue growth recovers to 6% or above in each of two consecutive quarters and quarterly diluted EPS returns to $0.42 or higher, confirming the recent volume softness was transient. Turns Cautious if operating margin falls below 33% for two consecutive quarters, or if quarterly diluted EPS falls below $0.30 at any point within the next twelve months.",
+  "issued": 6,
+  "second_check": null
+ },
+ "break_conditions": {
+  "rating_date": "2026-11-20",
+  "rating": "Neutral",
+  "extracted_by": {
+   "label": "Atlas"
+  },
+  "checked_at": "2026-11-23",
+  "summary": {
+   "met": 0,
+   "near": 0,
+   "notMet": 2,
+   "cannotCheck": 0,
+   "notCheckable": 2
+  },
+  "conditions": [
+   {
+    "id": "c1",
+    "quote": "Turns Positive if revenue growth recovers to 6% or above in each of two consecutive quarters and quarterly diluted EPS returns to $0.42 or higher",
+    "turns_to": "Positive",
+    "join": "all",
+    "state": "notMet",
+    "met_at_issue": false,
+    "true_before_rating": false,
+    "reading": "revenue growth against the same quarter a year earlier 2.4% (quarter ending 2026-07-31), 2.1% (quarter ending 2026-04-30); quarterly earnings per share $0.35 (quarter ending 2026-07-31)",
+    "tests": [
+     {
+      "quote": "revenue growth recovers to 6% or above in each of two consecutive quarters",
+      "measure": "revenue_growth_yoy",
+      "comparator": "gte",
+      "threshold": 6,
+      "window": {
+       "kind": "consecutive",
+       "quarters": 2
+      },
+      "state": "notMet",
+      "readings": [
+       {
+        "period_end": "2026-07-31",
+        "filed": "2026-09-29",
+        "value": 2.4302
+       },
+       {
+        "period_end": "2026-04-30",
+        "filed": "2026-05-29",
+        "value": 2.0921
+       }
+      ],
+      "reason": null
+     },
+     {
+      "quote": "quarterly diluted EPS returns to $0.42 or higher",
+      "measure": "eps",
+      "comparator": "gte",
+      "threshold": 0.42,
+      "window": {
+       "kind": "latest",
+       "quarters": 1
+      },
+      "state": "notMet",
+      "readings": [
+       {
+        "period_end": "2026-07-31",
+        "filed": "2026-09-29",
+        "value": 0.35
+       }
+      ],
+      "reason": null
+     }
+    ],
+    "themes": [
+     {
+      "tag": "growth",
+      "because": "revenue growth recovers to 6% or above"
+     },
+     {
+      "tag": "margins",
+      "because": "quarterly diluted EPS returns to $0.42 or higher"
+     }
+    ]
+   },
+   {
+    "id": "c2",
+    "quote": "Turns Cautious if operating margin falls below 33% for two consecutive quarters",
+    "turns_to": "Cautious",
+    "join": "all",
+    "state": "notMet",
+    "met_at_issue": false,
+    "true_before_rating": false,
+    "reading": "quarterly operating margin 32.0% (quarter ending 2026-07-31), 37.5% (quarter ending 2026-04-30)",
+    "tests": [
+     {
+      "quote": "operating margin falls below 33% for two consecutive quarters",
+      "measure": "operating_margin",
+      "comparator": "lt",
+      "threshold": 33,
+      "window": {
+       "kind": "consecutive",
+       "quarters": 2
+      },
+      "state": "notMet",
+      "readings": [
+       {
+        "period_end": "2026-07-31",
+        "filed": "2026-09-29",
+        "value": 32.0107
+       },
+       {
+        "period_end": "2026-04-30",
+        "filed": "2026-05-29",
+        "value": 37.5309
+       }
+      ],
+      "reason": null
+     }
+    ],
+    "themes": [
+     {
+      "tag": "margins",
+      "because": "operating margin falls below 33%"
+     }
+    ]
+   }
+  ],
+  "not_checkable": [
+   {
+    "quote": "or if quarterly diluted EPS falls below $0.30 at any point within the next twelve months",
+    "reason": "The condition could not be turned into a test we trust: its quote is a twelve-month figure but eps is quarterly."
+   },
+   {
+    "quote": "confirming the recent volume softness was transient",
+    "reason": "Volume softness is an event/qualitative judgment, not a directly measurable figure in the measure list."
+   }
+  ]
+ },
+ "key_figures": {
+  "revenue_ttm": 4666209000,
+  "free_cash_flow_ttm": 1267129000,
+  "operating_margin_pct": 35.42,
+  "net_margin_pct": 31.81,
+  "pe": 17.71,
+  "as_of": "2026-07-31"
+ },
+ "themes": {
+  "margins": 12,
+  "growth": 6,
+  "cash-generation": 3,
+  "consumer-demand": 3,
+  "input-costs": 2,
+  "mergers-disposals": 2,
+  "valuation": 2
+ },
+ "counts": {
+  "entries": 23,
+  "quarters": 8,
+  "open_forecasts": 3,
+  "record_faults": 0
+ },
+ "url": "https://stoquity.com/ledger/CPRT"
+}
+
+Source: Stoquity, record of 2026-12-07. https://stoquity.com/ledger/CPRT. Research and education, not investment advice.

@@ -1,0 +1,20 @@
+{
+  "name": "stoquity",
+  "owner": {
+    "name": "Stoquity",
+    "url": "https://stoquity.com"
+  },
+  "metadata": {
+    "description": "Stoquity research workflows for Claude"
+  },
+  "plugins": [
+    {
+      "name": "stoquity",
+      "version": "1.0.1",
+      "description": "Research large US companies from the Stoquity Research Ledger: ratings with what would prove them wrong, three-model earnings forecasts, pre-mortems and SEC-filed figures, each with its source and date.",
+      "category": "finance",
+      "homepage": "https://stoquity.com/claude",
+      "source": "./"
+    }
+  ]
+}

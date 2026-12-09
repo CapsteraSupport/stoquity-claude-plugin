@@ -1,0 +1,108 @@
+{
+ "ticker": "JPM",
+ "name": "JPMorgan Chase & Co.",
+ "exchange": null,
+ "sector": "Financials",
+ "industry": "National Commercial Banks",
+ "cik": 19617,
+ "coverage": "rated",
+ "profile": {
+  "headquarters": "New York, NY",
+  "incorporated": "DE",
+  "fiscal_year_end": "12-31",
+  "sic": "National Commercial Banks"
+ },
+ "market_value": 844000000000,
+ "rating": {
+  "rating": "Positive",
+  "conviction": "high",
+  "date": "2026-11-20",
+  "thesis": "JPMorgan earns above-cost-of-equity returns at scale — an ROE of 15.7% on a $362B equity base is a rare combination, and at 1.3% ROA the returns are not simply the product of leverage — and the revenue trajectory has visibly steepened, with trailing twelve-month revenue reaching $203.2B, a 13.2% gain versus FY2025's near-stall at 2.8%. Net interest income of $95.4B underwrites a durable spread-based earnings floor, and credit costs at 1.01% of gross loans remain orderly. At 12.5× trailing earnings and 2.28× book, the valuation is full but not untethered: a P/B in the mid-twos is supportable when ROE sits roughly 500 basis points above a reasonable cost of equity, and the franchise has historically commanded a persistent premium to the sector on that basis. The main caution is that Q2 2026's revenue surge to $57.3B — the standout in a string of otherwise $49–50B quarters — appears to include fee and trading income that may not repeat at the same level, so the trailing growth rate likely flatters the organic run rate. Credit quality bears watching: 1.01% provision coverage is not alarming, but it is not through-the-cycle low either, and any re-acceleration in charge-offs as higher-for-longer rates work through consumer and commercial books would pressure earnings more directly than NIM compression. On balance, the evidence tilts in JPMorgan's favor for the next twelve months — franchise quality is not in doubt, the capital base is robust, the multiple does not demand perfection — but the limited valuation cushion at 2.28× book keeps this Positive rather than Conviction.",
+  "breaks_if": "The Positive view is undermined if the provision-for-credit-losses ratio rises above 1.3% of gross loans for two consecutive quarters — a move the current 1.01% does not reflect — or if TTM ROE falls below 13% within the next four quarters, which would strip the anchor from a 2.28× P/B multiple. Either condition in isolation warrants a step down to Neutral; both together would shift the view to Cautious.",
+  "issued": 6,
+  "second_check": null
+ },
+ "break_conditions": {
+  "rating_date": "2026-11-20",
+  "rating": "Positive",
+  "extracted_by": {
+   "label": "Atlas"
+  },
+  "checked_at": "2026-11-23",
+  "summary": {
+   "met": 0,
+   "near": 0,
+   "notMet": 0,
+   "cannotCheck": 1,
+   "notCheckable": 2
+  },
+  "conditions": [
+   {
+    "id": "c1",
+    "quote": "TTM ROE falls below 13% within the next four quarters",
+    "turns_to": "Neutral",
+    "join": "all",
+    "state": "cannotCheck",
+    "met_at_issue": false,
+    "true_before_rating": false,
+    "reading": "return on equity over the last twelve months: waiting for the first report filed after the rating",
+    "tests": [
+     {
+      "quote": "TTM ROE falls below 13% within the next four quarters",
+      "measure": "roe",
+      "comparator": "lt",
+      "threshold": 13,
+      "window": {
+       "kind": "latest",
+       "quarters": 1
+      },
+      "state": "cannotCheck",
+      "readings": [],
+      "reason": "waiting for the first report filed after the rating"
+     }
+    ],
+    "themes": [
+     {
+      "tag": "valuation",
+      "because": "strip the anchor from a 2.28× P/B multiple"
+     }
+    ]
+   }
+  ],
+  "not_checkable": [
+   {
+    "quote": "the provision-for-credit-losses ratio rises above 1.3% of gross loans for two consecutive quarters",
+    "reason": "Provision-for-credit-losses as a percentage of gross loans is a segment/balance-sheet ratio not directly available as any listed measure; net_margin used in conditions above is an approximation but the true ratio requires gross loan balances not in the."
+   },
+   {
+    "quote": "both together would shift the view to Cautious",
+    "reason": "The condition could not be turned into a test we trust: its quote is not part of its condition (\"provision-for-credit-losses ratio rises above 1.3% of gross \")."
+   }
+  ]
+ },
+ "key_figures": {
+  "revenue_ttm": 203153000000,
+  "free_cash_flow_ttm": null,
+  "operating_margin_pct": null,
+  "net_margin_pct": 32.48,
+  "pe": 12.79,
+  "as_of": "2026-09-30"
+ },
+ "themes": {
+  "credit-conditions": 6,
+  "valuation": 6,
+  "accounting": 3,
+  "growth": 2,
+  "interest-rates": 2,
+  "margins": 2
+ },
+ "counts": {
+  "entries": 20,
+  "quarters": 8,
+  "open_forecasts": 2,
+  "record_faults": 0
+ },
+ "url": "https://stoquity.com/ledger/JPM"
+}
+
+Source: Stoquity, record of 2026-12-07. https://stoquity.com/ledger/JPM. Research and education, not investment advice.

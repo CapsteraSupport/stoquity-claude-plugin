@@ -1,0 +1,71 @@
+{
+ "written": "2026-11-21",
+ "period_end": "2026-12-30",
+ "expected_by": "2027-02-12",
+ "items": [
+  {
+   "id": "JPM-REV",
+   "metric": "revenue",
+   "statement": "Revenue for the quarter is at least $51.8B",
+   "comparator": ">=",
+   "threshold": 51846496721.230835,
+   "unit": "USD",
+   "period_end": "2026-12-30",
+   "basis": "the year-ago quarter ($45.8B) grown at the recent average rate of 13.2%",
+   "models": [
+    {
+     "label": "Atlas",
+     "probability": 35,
+     "reason": "Recent ex-outlier growth of 7-10% y/y suggests ~$49-50B; 13%+ growth needed for threshold appears unlikely given Q4 seasonal softness."
+    },
+    {
+     "label": "Bridge",
+     "probability": 65,
+     "reason": "The claim assumes maintaining the average of recent Y/Y growth, including a strong outlier quarter. It also implies sequential growth from Q3 to Q4."
+    },
+    {
+     "label": "Compass",
+     "probability": 35,
+     "reason": "Requires 13.2% growth vs year-ago, above recent 7-10% trend except one outlier quarter."
+    }
+   ],
+   "mean": 45,
+   "spread": 30,
+   "status": "pending",
+   "resolution": null
+  },
+  {
+   "id": "JPM-EPS",
+   "metric": "epsDiluted",
+   "statement": "Diluted earnings per share are at least $4.64",
+   "comparator": ">=",
+   "threshold": 4.639999999999999,
+   "unit": "USD/share",
+   "period_end": "2026-12-30",
+   "basis": "the year-ago quarter's $4.64",
+   "models": [
+    {
+     "label": "Atlas",
+     "probability": 85,
+     "reason": "Recent EPS well above $4.64; threshold merely matches year-ago; would require significant unexpected charges to miss."
+    },
+    {
+     "label": "Bridge",
+     "probability": 90,
+     "reason": "Recent quarters show strong positive Y/Y EPS growth. Reaching the year-ago EPS of $4.64 (which was negative Y/Y) is highly probable."
+    },
+    {
+     "label": "Compass",
+     "probability": 85,
+     "reason": "Recent EPS ($5.57-$7.70) well above $4.64 threshold; only a severe negative surprise would miss it."
+    }
+   ],
+   "mean": 86.66666666666667,
+   "spread": 5,
+   "status": "pending",
+   "resolution": null
+  }
+ ]
+}
+
+Source: Stoquity, record of 2026-12-07. https://stoquity.com/ledger/JPM. Research and education, not investment advice.

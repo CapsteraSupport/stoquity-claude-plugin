@@ -1,0 +1,149 @@
+{
+ "ticker": "CL",
+ "name": "Colgate-Palmolive",
+ "exchange": "NYSE",
+ "sector": "Consumer Staples",
+ "industry": "Household Products",
+ "cik": 21665,
+ "coverage": "rated",
+ "profile": {
+  "headquarters": "New York, NY",
+  "incorporated": "DE",
+  "fiscal_year_end": "12-31",
+  "sic": "Perfumes, Cosmetics & Other Toilet Preparations"
+ },
+ "market_value": 78800000000,
+ "rating": {
+  "rating": "Neutral",
+  "conviction": "moderate",
+  "date": "2026-11-20",
+  "thesis": "Colgate's oral care franchise sits on solid ground. Revenue growth has genuinely stepped up — from roughly 1% in mid-2025 to 5.9% over the trailing year — diluted EPS has climbed in each of the three most recent quarters, and free cash flow at $3.8B runs about $1.7B ahead of reported net income. That gap warrants a moment's attention. For a heavily branded consumer company carrying substantial amortization on acquired intangibles, free cash flow routinely clears GAAP earnings, and the gap here is consistent with large non-cash charges — most plausibly depreciation and amortization, alongside whatever event produced the Q4 2025 earnings loss. Viewed through the cash lens, the business trades at roughly 21x trailing free cash flow, a materially less demanding entry than the headline P/E implies and within the range a durable consumer franchise can support. Viewed through reported earnings, the picture is different: a trailing P/E of 38.2x sits well outside the 18-to-24x band that consumer staples names typically command for their demand stability, and a 14.8% operating margin is below what a shelf-dominant oral care brand should earn structurally. The revenue growth rate also shows an internal seam: an 8.4% year-on-year print in Q1 2026 has since stepped back to 4.9% and then 4.6%, suggesting the strongest phase of the recent acceleration may already be behind it. None of this is alarming, but none of it is cheap either. The brand moat and reliable cash conversion are genuinely valuable properties; at current multiples, they are also fully reflected. The upside over the next year is bounded, and the margin story needs to visibly resolve before the earnings-based valuation returns to a range that staples investors can hold with confidence. This is a quality name at a full price — no real edge either way.",
+  "breaks_if": "The Neutral call shifts Positive if operating margin recovers to 17% or above for two consecutive reported quarters, indicating the Q4 2025 charges were genuinely non-recurring and structural margins are rebounding. It shifts Cautious if year-over-year revenue growth falls below 2% in any two of the next three quarterly prints, implying the mid-2026 acceleration has fully reversed and the top-line step-up was not durable.",
+  "issued": 6,
+  "second_check": null
+ },
+ "break_conditions": {
+  "rating_date": "2026-11-20",
+  "rating": "Neutral",
+  "extracted_by": {
+   "label": "Atlas"
+  },
+  "checked_at": "2026-11-23",
+  "summary": {
+   "met": 1,
+   "near": 0,
+   "notMet": 0,
+   "cannotCheck": 1,
+   "notCheckable": 0
+  },
+  "conditions": [
+   {
+    "id": "c1",
+    "quote": "The Neutral call shifts Positive if operating margin recovers to 17% or above for two consecutive reported quarters",
+    "turns_to": "Positive",
+    "join": "all",
+    "state": "met",
+    "met_at_issue": true,
+    "true_before_rating": false,
+    "reading": "quarterly operating margin 20.3% (quarter ending 2026-09-30), 19.0% (quarter ending 2026-06-30)",
+    "tests": [
+     {
+      "quote": "operating margin recovers to 17% or above for two consecutive reported quarters",
+      "measure": "operating_margin",
+      "comparator": "gte",
+      "threshold": 17,
+      "window": {
+       "kind": "consecutive",
+       "quarters": 2
+      },
+      "state": "met",
+      "readings": [
+       {
+        "period_end": "2026-09-30",
+        "filed": "2026-10-30",
+        "value": 20.2645
+       },
+       {
+        "period_end": "2026-06-30",
+        "filed": "2026-07-31",
+        "value": 18.9517
+       }
+      ],
+      "reason": null
+     }
+    ],
+    "themes": [
+     {
+      "tag": "margins",
+      "because": "operating margin recovers to 17% or above"
+     },
+     {
+      "tag": "accounting",
+      "because": "Q4 2025 charges were genuinely non-recurring"
+     }
+    ]
+   },
+   {
+    "id": "c2",
+    "quote": "It shifts Cautious if year-over-year revenue growth falls below 2% in any two of the next three quarterly prints",
+    "turns_to": "Cautious",
+    "join": "all",
+    "state": "cannotCheck",
+    "met_at_issue": false,
+    "true_before_rating": false,
+    "reading": "revenue growth against the same quarter a year earlier: waiting for the first report filed after the rating",
+    "tests": [
+     {
+      "quote": "year-over-year revenue growth falls below 2% in any two of the next three quarterly prints",
+      "measure": "revenue_growth_yoy",
+      "comparator": "lt",
+      "threshold": 2,
+      "window": {
+       "kind": "latest",
+       "quarters": 1
+      },
+      "state": "cannotCheck",
+      "readings": [],
+      "reason": "waiting for the first report filed after the rating"
+     }
+    ],
+    "themes": [
+     {
+      "tag": "growth",
+      "because": "year-over-year revenue growth falls below 2%"
+     },
+     {
+      "tag": "consumer-demand",
+      "because": "mid-2026 acceleration has fully reversed and the top-line step-up was not durable"
+     }
+    ]
+   }
+  ],
+  "not_checkable": []
+ },
+ "key_figures": {
+  "revenue_ttm": 21284000000,
+  "free_cash_flow_ttm": 3789000000,
+  "operating_margin_pct": 14.85,
+  "net_margin_pct": 9.65,
+  "pe": 38.36,
+  "as_of": "2026-09-30"
+ },
+ "themes": {
+  "growth": 6,
+  "accounting": 5,
+  "consumer-demand": 5,
+  "margins": 4,
+  "valuation": 3,
+  "cash-generation": 2
+ },
+ "counts": {
+  "entries": 16,
+  "quarters": 8,
+  "open_forecasts": 3,
+  "record_faults": 0
+ },
+ "url": "https://stoquity.com/ledger/CL"
+}
+
+Source: Stoquity, record of 2026-12-07. https://stoquity.com/ledger/CL. Research and education, not investment advice.

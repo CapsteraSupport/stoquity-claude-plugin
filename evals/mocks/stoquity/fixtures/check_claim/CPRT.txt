@@ -1,0 +1,106 @@
+{
+ "claim": "Copart’s revenue grew more than 10% last year",
+ "measures": [
+  {
+   "measure": "revenue_growth_yoy",
+   "label": "revenue growth against the same quarter a year earlier",
+   "unit": "pct",
+   "readings": [
+    {
+     "period_end": "2026-07-31",
+     "filed": "2026-09-29",
+     "value": 2.43,
+     "filing": {
+      "form": "10-K",
+      "accession": "0001193125-26-405731",
+      "url": "https://www.sec.gov/Archives/edgar/data/900075/000119312526405731/0001193125-26-405731-index.htm"
+     }
+    },
+    {
+     "period_end": "2026-04-30",
+     "filed": "2026-05-29",
+     "value": 2.09,
+     "filing": {
+      "form": "10-Q",
+      "accession": "0001193125-26-245578",
+      "url": "https://www.sec.gov/Archives/edgar/data/900075/000119312526245578/0001193125-26-245578-index.htm"
+     }
+    },
+    {
+     "period_end": "2026-01-31",
+     "filed": "2026-03-03",
+     "value": -3.58,
+     "filing": {
+      "form": "10-Q",
+      "accession": "0001193125-26-088593",
+      "url": "https://www.sec.gov/Archives/edgar/data/900075/000119312526088593/0001193125-26-088593-index.htm"
+     }
+    },
+    {
+     "period_end": "2025-10-31",
+     "filed": "2025-11-24",
+     "value": 0.72,
+     "filing": {
+      "form": "10-Q",
+      "accession": "0001193125-25-291660",
+      "url": "https://www.sec.gov/Archives/edgar/data/900075/000119312525291660/0001193125-25-291660-index.htm"
+     }
+    },
+    {
+     "period_end": "2025-07-31",
+     "filed": "2026-09-29",
+     "value": 5.25,
+     "filing": {
+      "form": "10-K",
+      "accession": "0001193125-26-405731",
+      "url": "https://www.sec.gov/Archives/edgar/data/900075/000119312526405731/0001193125-26-405731-index.htm"
+     }
+    },
+    {
+     "period_end": "2025-04-30",
+     "filed": "2026-05-29",
+     "value": 7.49,
+     "filing": {
+      "form": "10-Q",
+      "accession": "0001193125-26-245578",
+      "url": "https://www.sec.gov/Archives/edgar/data/900075/000119312526245578/0001193125-26-245578-index.htm"
+     }
+    }
+   ]
+  },
+  {
+   "measure": "revenue_growth_ttm",
+   "label": "growth in twelve-month revenue against the twelve months before",
+   "unit": "pct",
+   "readings": [
+    {
+     "period_end": "2026-07-31",
+     "filed": "2026-09-29",
+     "value": 0.41,
+     "filing": {
+      "form": "10-K",
+      "accession": "0001193125-26-405731",
+      "url": "https://www.sec.gov/Archives/edgar/data/900075/000119312526405731/0001193125-26-405731-index.htm"
+     }
+    }
+   ]
+  }
+ ],
+ "test": {
+  "measure": "revenue_growth_yoy",
+  "comparator": "gt",
+  "threshold": 10,
+  "quarters": 1,
+  "result": "not met"
+ },
+ "related_conditions": [
+  {
+   "quote": "Turns Positive if revenue growth recovers to 6% or above in each of two consecutive quarters and quarterly diluted EPS returns to $0.42 or higher",
+   "state": "notMet",
+   "turns_to": "Positive"
+  }
+ ],
+ "note": "Figures are from the company’s SEC filings, newest first, each with the date it was filed. They show what was reported, not whether the claim is fair: weigh them, quote them with their dates, and say what they do not cover."
+}
+
+Source: Stoquity, record of 2026-12-07. https://stoquity.com/ledger/CPRT. Research and education, not investment advice.

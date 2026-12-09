@@ -1,0 +1,102 @@
+{
+ "written": "2026-11-30",
+ "period_end": "2027-01-30",
+ "expected_by": "2027-02-17",
+ "items": [
+  {
+   "id": "ADI-REV",
+   "metric": "revenue",
+   "statement": "Revenue for the quarter is at least $4.34B",
+   "comparator": ">=",
+   "threshold": 4341198363.650315,
+   "unit": "USD",
+   "period_end": "2027-01-30",
+   "basis": "the year-ago quarter ($3.16B) grown at the recent average rate of 37.4%",
+   "models": [
+    {
+     "label": "Atlas",
+     "probability": 52,
+     "reason": "Threshold ~$4.34B is just below last reported $4.37B; Jan quarter typically sees seasonal softness from Oct quarter peak."
+    },
+    {
+     "label": "Bridge",
+     "probability": 58,
+     "reason": "Strong cyclical recovery momentum supports holding near Q4's $4.37B, though winter quarter seasonality creates moderate sequential headwinds."
+    },
+    {
+     "label": "Compass",
+     "probability": 85,
+     "reason": "Recent y/y growth accelerated to 42.2%; even with deceleration, exceeding $4.34B is highly probable given Q4's $4.37B base."
+    }
+   ],
+   "mean": 65,
+   "spread": 33,
+   "status": "pending",
+   "resolution": null
+  },
+  {
+   "id": "ADI-EPS",
+   "metric": "epsDiluted",
+   "statement": "Diluted earnings per share are at least $1.69",
+   "comparator": ">=",
+   "threshold": 1.69,
+   "unit": "USD/share",
+   "period_end": "2027-01-30",
+   "basis": "the year-ago quarter's $1.69",
+   "models": [
+    {
+     "label": "Atlas",
+     "probability": 88,
+     "reason": "Threshold is year-ago $1.69; recent EPS at $3.38 shows massive growth; seasonal dip unlikely to drop below $1.69."
+    },
+    {
+     "label": "Bridge",
+     "probability": 92,
+     "reason": "Trailing EPS reached $3.38 on strong operating leverage, providing a massive buffer above the $1.69 threshold barring major charges."
+    },
+    {
+     "label": "Compass",
+     "probability": 97,
+     "reason": "EPS doubled to $3.38 in the latest quarter; falling below the year-ago $1.69 would require a drastic reversal of momentum."
+    }
+   ],
+   "mean": 92.33333333333333,
+   "spread": 9,
+   "status": "pending",
+   "resolution": null
+  },
+  {
+   "id": "ADI-FCF",
+   "metric": "freeCashFlow",
+   "statement": "Free cash flow for the quarter is at least $1.26B",
+   "comparator": ">=",
+   "threshold": 1259202000,
+   "unit": "USD",
+   "period_end": "2027-01-30",
+   "basis": "the year-ago quarter's $1.26B",
+   "models": [
+    {
+     "label": "Atlas",
+     "probability": 85,
+     "reason": "FCF threshold $1.26B well below recent $2.00B; strong FCF trajectory makes clearing this bar highly probable despite seasonality."
+    },
+    {
+     "label": "Bridge",
+     "probability": 80,
+     "reason": "Roughly 40% historical Q1 FCF margins applied to ~$4.3B revenue comfortably clear $1.26B despite seasonal Q1 bonus payouts."
+    },
+    {
+     "label": "Compass",
+     "probability": 89,
+     "reason": "FCF reached $2.00B recently and Q1 typically shows ~40% conversion; matching year-ago $1.26B on higher revenue is very likely."
+    }
+   ],
+   "mean": 84.66666666666667,
+   "spread": 9,
+   "status": "pending",
+   "resolution": null
+  }
+ ]
+}
+
+Source: Stoquity, record of 2026-12-07. https://stoquity.com/ledger/ADI. Research and education, not investment advice.

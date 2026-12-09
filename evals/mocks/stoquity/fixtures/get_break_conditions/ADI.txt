@@ -1,0 +1,108 @@
+{
+ "rating_date": "2026-11-20",
+ "rating": "Positive",
+ "extracted_by": {
+  "label": "Atlas"
+ },
+ "checked_at": "2026-11-30",
+ "summary": {
+  "met": 0,
+  "near": 0,
+  "notMet": 2,
+  "cannotCheck": 0,
+  "notCheckable": 0
+ },
+ "conditions": [
+  {
+   "id": "c1",
+   "quote": "revenue growth decelerates below 15% year-over-year in two consecutive quarters",
+   "turns_to": "review",
+   "join": "all",
+   "state": "notMet",
+   "met_at_issue": false,
+   "true_before_rating": false,
+   "reading": "revenue growth against the same quarter a year earlier 42.2% (quarter ending 2026-10-31), 39.6% (quarter ending 2026-08-01)",
+   "tests": [
+    {
+     "quote": "revenue growth decelerates below 15% year-over-year in two consecutive quarters",
+     "measure": "revenue_growth_yoy",
+     "comparator": "lt",
+     "threshold": 15,
+     "window": {
+      "kind": "consecutive",
+      "quarters": 2
+     },
+     "state": "notMet",
+     "readings": [
+      {
+       "period_end": "2026-10-31",
+       "filed": "2026-11-24",
+       "value": 42.1734
+      },
+      {
+       "period_end": "2026-08-01",
+       "filed": "2026-08-19",
+       "value": 39.6324
+      }
+     ],
+     "reason": null
+    }
+   ],
+   "themes": [
+    {
+     "tag": "growth",
+     "because": "cyclical upturn has stalled"
+    },
+    {
+     "tag": "valuation",
+     "because": "current multiple becomes hard to defend"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "quote": "operating margin retreats below 28% for two consecutive quarters",
+   "turns_to": "review",
+   "join": "all",
+   "state": "notMet",
+   "met_at_issue": false,
+   "true_before_rating": false,
+   "reading": "quarterly operating margin 42.7% (quarter ending 2026-10-31), 40.1% (quarter ending 2026-08-01)",
+   "tests": [
+    {
+     "quote": "operating margin retreats below 28% for two consecutive quarters",
+     "measure": "operating_margin",
+     "comparator": "lt",
+     "threshold": 28,
+     "window": {
+      "kind": "consecutive",
+      "quarters": 2
+     },
+     "state": "notMet",
+     "readings": [
+      {
+       "period_end": "2026-10-31",
+       "filed": "2026-11-24",
+       "value": 42.7243
+      },
+      {
+       "period_end": "2026-08-01",
+       "filed": "2026-08-19",
+       "value": 40.1047
+      }
+     ],
+     "reason": null
+    }
+   ],
+   "themes": [
+    {
+     "tag": "margins",
+     "because": "fixed-cost absorption visible through this recovery is reversing"
+    }
+   ]
+  }
+ ],
+ "not_checkable": []
+}
+
+Source: Stoquity, record of 2026-12-07. https://stoquity.com/ledger/ADI. Research and education, not investment advice.

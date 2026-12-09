@@ -1,0 +1,68 @@
+{
+ "current": {
+  "written": "2026-11-22",
+  "rating_date": "2026-11-20",
+  "rating": "Positive",
+  "author": {
+   "label": "Atlas"
+  },
+  "why_chosen": "It was the most skeptical of this company’s next quarter, averaging 69% across the open forecasts.",
+  "headline": "Capex cycle never converts: free cash flow collapses below $40 billion break condition",
+  "most_likely": "Free cash flow breaching the $40 billion floor is most likely because the December quarter structurally prints near $6 billion, the investment cycle is explicitly described as ongoing and unproven, and year-over-year free cash flow is already declining despite 19% revenue growth — the math is already close to the break level.",
+  "attacks": [
+   {
+    "targets": "trailing-twelve-month free cash flow falls below $40 billion — break condition",
+    "argument": "The four most recent quarters sum to $59.95 billion in free cash flow, already down sharply from the prior-year comparable. The December quarter repeatedly prints near $5-6 billion. If the investment cycle intensifies even modestly, one more weak December quarter pulls trailing-twelve-month free cash flow below the $40 billion break level, formally invalidating the Positive view.",
+    "watch": "Trailing-twelve-month free cash flow reported each quarter; a December 2026 print below $6 billion is the trigger to watch.",
+    "severity": "high"
+   },
+   {
+    "targets": "cloud and AI-monetization revenue will eventually outgrow the investment cycle",
+    "argument": "Backlog jumped from $304 billion to $683 billion in four quarters, signaling commitments not yet revenue. If those contracts monetize slower than capex bills arrive — which the September 2026 free cash flow down 27% year-over-year already shows — the productive-investment assumption breaks before cash conversion normalizes, leaving margin expansion as the only prop.",
+    "watch": "Revenue growth rate against sequential backlog change; backlog growth outpacing revenue growth for two consecutive quarters signals the gap is widening.",
+    "severity": "high"
+   },
+   {
+    "targets": "revenue growth decelerates below 12% for two consecutive reported quarters — break condition",
+    "argument": "Growth was 12.3% and 13.3% in the two quarters ending December 2024 and March 2025 — already near the 12% trip wire. The current 16-19% band rests on AI demand holding without demand-saturation or competitive displacement. A single macro softening or enterprise budget freeze could push two consecutive quarters below 12%, triggering the break condition at a $346 billion revenue base where incremental share is structurally harder to find.",
+    "watch": "Reported year-over-year revenue growth in each of the next two consecutive quarters; two prints below 12% activate the break.",
+    "severity": "medium"
+   }
+  ]
+ },
+ "earlier": [
+  {
+   "written": "2026-11-22",
+   "rating_date": "2026-10-29",
+   "rating": "Positive",
+   "author": {
+    "label": "Atlas"
+   },
+   "why_chosen": "It was the most skeptical of this company’s next quarter, averaging 69% across the open forecasts.",
+   "headline": "FCF margin collapses further as capex surges, breaking the 15% floor condition",
+   "most_likely": "The December-quarter FCF collapse is the most likely failure. It has already happened twice in consecutive December periods ($6.49B and $5.88B), suggesting a structural capex seasonality that mechanically breaks the 15% FCF margin floor and triggers the explicit Cautious condition.",
+   "attacks": [
+    {
+     "targets": "FCF margin 'slides below 15% without a credible, time-bounded capex rationale",
+     "argument": "The December quarters already show FCF collapsing: $5.88B in 2025-12-31 and $6.49B in 2024-12-31 against $80B+ revenue runs — well below 10% FCF margin. If the next December quarter repeats this pattern, the 15% annual FCF margin floor is broken and the break condition triggers without management providing a bounded capex commitment.",
+     "watch": "Quarterly FCF in the 2026-12-31 report; if below roughly $12B, trailing FCF margin breaches 15%.",
+     "severity": "high"
+    },
+    {
+     "targets": "revenue growth decelerates below 12% annualized for two consecutive fiscal quarters",
+     "argument": "Growth decelerated to 13.3% and 12.3% in the March and December 2025 quarters before re-accelerating. The base effect now becomes harder: the most recent quarters comp against 18%+ growth. A single macro softening or cloud-spend pause could push two consecutive quarters below 12%, directly triggering the Cautious break condition and invalidating the positive rating.",
+     "watch": "Year-over-year revenue growth in the two quarters following 2026-09-30; flag if either prints below 12%.",
+     "severity": "high"
+    },
+    {
+     "targets": "$3.9T market cap prices in everything going right'; P/E 29.5x 'sits at low end",
+     "argument": "The P/E has already compressed from the 29.5x cited in the thesis to 25.2x in the current figures, yet the stock is still down 8.6%. Multiple compression is already under way. If the FCF yield stays at 1.7% with no FCF margin recovery, the market re-rates toward the cash multiple of 58x rather than the earnings multiple, pushing the stock lower without any fundamental deterioration.",
+     "watch": "Reported P/E and FCF yield in each subsequent quarter; sustained FCF yield below 2% with P/E below 25x signals continued de-rating.",
+     "severity": "medium"
+    }
+   ]
+  }
+ ]
+}
+
+Source: Stoquity, record of 2026-12-07. https://stoquity.com/ledger/MSFT. Research and education, not investment advice.

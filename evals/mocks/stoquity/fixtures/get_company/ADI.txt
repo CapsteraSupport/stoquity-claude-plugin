@@ -1,0 +1,156 @@
+{
+ "ticker": "ADI",
+ "name": "Analog Devices",
+ "exchange": "NASDAQ",
+ "sector": "Information Technology",
+ "industry": "Semiconductors",
+ "cik": 6281,
+ "coverage": "rated",
+ "profile": {
+  "headquarters": "Wilmington, MA",
+  "incorporated": "MA",
+  "fiscal_year_end": "10-31",
+  "sic": "Semiconductors & Related Devices"
+ },
+ "market_value": 169000000000,
+ "rating": {
+  "rating": "Positive",
+  "conviction": "moderate",
+  "date": "2026-11-20",
+  "thesis": "Analog Devices has delivered one of the sharper earnings recoveries in the semiconductor space over the past year. Revenue grew at an accelerating pace through each of the past four reported quarters, reaching 39.6% year-over-year in the most recent period — a rate that reflects both a full upturn in core end markets (industrial automation, automotive, and communications infrastructure) and the franchise's pricing discipline in long-cycle analog and mixed-signal products. Free cash flow of $4.9B over the trailing twelve months runs roughly $800M above the $4.1B in reported net income. The spread is consistent with meaningful non-cash amortization charges — the expected shape of a capital-light cash converter in the semiconductor space — and not a signal of earnings-quality concern. Operating margins at 35.5% on the trailing period confirm that fixed costs are well-absorbed at current revenue volumes, a marked improvement from the fiscal year ended November 2025 when the net margin was only 20.6% on lower volumes.\n\nThe valuation is the honest tension. At a trailing P/E of roughly 40 times and a free-cash-flow yield approaching 3%, ADI is priced for quality and cyclical recovery, but the multiple leaves limited cushion if momentum slows. For context, the same current price implies a P/E above 75 times against the depressed EPS reported for fiscal year 2025 — the compression since has been earned through real earnings growth, not multiple expansion. Even so, 40 times trailing earnings is a price that demands continued delivery, and there is no obvious valuation buffer.\n\nWe lean positive on the name from here. The growth trajectory is genuine and accelerating, cash conversion is healthy, and analog semiconductor franchises — with their sticky customer relationships, long qualification cycles, and mission-critical applications — are not easily displaced. What keeps the call from going higher is the valuation itself: the evidence tilts clearly in ADI's favor, but the asymmetry is not dramatic given where the cycle already sits and what the multiple already reflects.",
+  "breaks_if": "The Positive call would be undermined if revenue growth decelerates below 15% year-over-year in two consecutive quarters — a signal that the cyclical upturn has stalled and the current multiple becomes hard to defend — or if operating margin retreats below 28% for two consecutive quarters, indicating that the fixed-cost absorption visible through this recovery is reversing. Neither condition is met in the figures available today.",
+  "issued": 5,
+  "second_check": null
+ },
+ "break_conditions": {
+  "rating_date": "2026-11-20",
+  "rating": "Positive",
+  "extracted_by": {
+   "label": "Atlas"
+  },
+  "checked_at": "2026-11-30",
+  "summary": {
+   "met": 0,
+   "near": 0,
+   "notMet": 2,
+   "cannotCheck": 0,
+   "notCheckable": 0
+  },
+  "conditions": [
+   {
+    "id": "c1",
+    "quote": "revenue growth decelerates below 15% year-over-year in two consecutive quarters",
+    "turns_to": "review",
+    "join": "all",
+    "state": "notMet",
+    "met_at_issue": false,
+    "true_before_rating": false,
+    "reading": "revenue growth against the same quarter a year earlier 42.2% (quarter ending 2026-10-31), 39.6% (quarter ending 2026-08-01)",
+    "tests": [
+     {
+      "quote": "revenue growth decelerates below 15% year-over-year in two consecutive quarters",
+      "measure": "revenue_growth_yoy",
+      "comparator": "lt",
+      "threshold": 15,
+      "window": {
+       "kind": "consecutive",
+       "quarters": 2
+      },
+      "state": "notMet",
+      "readings": [
+       {
+        "period_end": "2026-10-31",
+        "filed": "2026-11-24",
+        "value": 42.1734
+       },
+       {
+        "period_end": "2026-08-01",
+        "filed": "2026-08-19",
+        "value": 39.6324
+       }
+      ],
+      "reason": null
+     }
+    ],
+    "themes": [
+     {
+      "tag": "growth",
+      "because": "cyclical upturn has stalled"
+     },
+     {
+      "tag": "valuation",
+      "because": "current multiple becomes hard to defend"
+     }
+    ]
+   },
+   {
+    "id": "c2",
+    "quote": "operating margin retreats below 28% for two consecutive quarters",
+    "turns_to": "review",
+    "join": "all",
+    "state": "notMet",
+    "met_at_issue": false,
+    "true_before_rating": false,
+    "reading": "quarterly operating margin 42.7% (quarter ending 2026-10-31), 40.1% (quarter ending 2026-08-01)",
+    "tests": [
+     {
+      "quote": "operating margin retreats below 28% for two consecutive quarters",
+      "measure": "operating_margin",
+      "comparator": "lt",
+      "threshold": 28,
+      "window": {
+       "kind": "consecutive",
+       "quarters": 2
+      },
+      "state": "notMet",
+      "readings": [
+       {
+        "period_end": "2026-10-31",
+        "filed": "2026-11-24",
+        "value": 42.7243
+       },
+       {
+        "period_end": "2026-08-01",
+        "filed": "2026-08-19",
+        "value": 40.1047
+       }
+      ],
+      "reason": null
+     }
+    ],
+    "themes": [
+     {
+      "tag": "margins",
+      "because": "fixed-cost absorption visible through this recovery is reversing"
+     }
+    ]
+   }
+  ],
+  "not_checkable": []
+ },
+ "key_figures": {
+  "revenue_ttm": 15179047000,
+  "free_cash_flow_ttm": 5452635000,
+  "operating_margin_pct": 38.59,
+  "net_margin_pct": 32.92,
+  "pe": 33.81,
+  "as_of": "2026-10-31"
+ },
+ "themes": {
+  "margins": 7,
+  "growth": 6,
+  "valuation": 6,
+  "consumer-demand": 2,
+  "leverage-refinancing": 2,
+  "accounting": 1
+ },
+ "counts": {
+  "entries": 20,
+  "quarters": 8,
+  "open_forecasts": 3,
+  "record_faults": 0
+ },
+ "url": "https://stoquity.com/ledger/ADI"
+}
+
+Source: Stoquity, record of 2026-12-07. https://stoquity.com/ledger/ADI. Research and education, not investment advice.

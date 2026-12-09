@@ -1,0 +1,68 @@
+{
+ "current": {
+  "written": "2026-11-22",
+  "rating_date": "2026-11-20",
+  "rating": "Neutral",
+  "author": {
+   "label": "Atlas"
+  },
+  "why_chosen": "Its probabilities for the next quarter (average 61%) were furthest from the other two models’.",
+  "headline": "Revenue deceleration breaches the 2% floor, exposing the neutral call as too benign",
+  "most_likely": "The deceleration attack is most likely. Growth has fallen sequentially for three straight quarters from 8.4% to 4.6%, and the prior trough was 1.9%. The trajectory is already pointing at the 2% break condition, making a downside miss the path of least resistance.",
+  "attacks": [
+   {
+    "targets": "growth rate shows an internal seam… 4.9% and then 4.6%, suggesting the strongest phase may already be behind it",
+    "argument": "Revenue growth has decelerated every quarter since Q1 2026's 8.4% print, landing at 4.6% in Q3 2026. The prior trough was 1.9% in mid-2025. One more leg down puts growth below 2% and triggers the stated Cautious break condition, making Neutral wrong to the downside.",
+    "watch": "Year-on-year revenue growth in Q4 2026 and Q1 2027 quarterly filings; two prints below 2% confirm the break.",
+    "severity": "high"
+   },
+   {
+    "targets": "trailing P/E of 38.2x sits well outside the 18-to-24x band… operating margin needs to visibly resolve",
+    "argument": "At 38.2x earnings with operating margin stuck at 14.8%, any further EPS disappointment — a repeat of the Q4 2025 loss of $0.04 — compresses EPS faster than the multiple can reset. The stock re-rates lower without margin recovery to 17%, meaning Neutral understates the downside risk.",
+    "watch": "Reported operating margin and EPS in each quarterly filing; a second sub-zero or near-zero EPS quarter signals the multiple is unsustainable.",
+    "severity": "high"
+   },
+   {
+    "targets": "free cash flow at $3.8B runs about $1.7B ahead of reported net income… gap warrants a moment's attention",
+    "argument": "The thesis accepts the FCF/GAAP gap as benign amortization. If the Q4 2025 charge that produced the EPS loss of $0.04 recurs or reveals a larger write-down cycle, FCF itself could compress. Trailing FCF already fluctuates from $476M to $1.28B per quarter, making the $3.8B annual figure fragile.",
+    "watch": "Free cash flow per quarter in upcoming filings; a full-year FCF total materially below $3.8B would invalidate the 21x FCF valuation anchor.",
+    "severity": "medium"
+   }
+  ]
+ },
+ "earlier": [
+  {
+   "written": "2026-11-22",
+   "rating_date": "2026-11-02",
+   "rating": "Neutral",
+   "author": {
+    "label": "Atlas"
+   },
+   "why_chosen": "Its probabilities for the next quarter (average 61%) were furthest from the other two models’.",
+   "headline": "Revenue re-acceleration triggers a Positive rating flip, making Neutral wrong to the upside",
+   "most_likely": "The Positive break condition is already satisfied by the two consecutive quarters of 4%+ revenue growth in Q2 and Q3 2026. The Neutral rating is wrong by its own stated rules, making the upside failure the most plausible outcome.",
+   "attacks": [
+    {
+     "targets": "break condition: 'turns Positive if revenue growth re-accelerates to 4% or above for two consecutive quarters",
+     "argument": "Revenue has already hit 4.6% in Q3 2026 and 4.9% in Q2 2026 — two consecutive quarters above 4%. FCF margin remains healthy with $1.04B on $5.37B revenue. The Positive break condition has been met. The Neutral rating is already stale by its own stated rules.",
+     "watch": "Q4 2026 reported revenue growth staying at or above 4% confirms the Positive flip is fully triggered.",
+     "severity": "high"
+    },
+    {
+     "targets": "revenue that grew just 1.4% in the most recent fiscal year' and 'barely outpaces inflation",
+     "argument": "The thesis anchors on 1.4% annual growth as a core concern, but the four most recent quarters show acceleration: 5.8%, 8.4%, 4.9%, 4.6%. The slowdown narrative is factually outdated. The market re-rates the stock higher as it recognizes growth has returned, leaving Neutral looking wrong to the upside.",
+     "watch": "Annual revenue growth rate in the next full fiscal year filing compared to the 1.4% figure cited in the thesis.",
+     "severity": "high"
+    },
+    {
+     "targets": "37× GAAP earnings on revenue that grew just 1.4%' and 'P/S of 3.8× on near-flat growth",
+     "argument": "The valuation concern assumes stagnant growth justifies caution. But with revenue now growing above 4% and EPS recovering from the Q4 2025 loss of -$0.04 to $0.94, earnings leverage is expanding. A higher growth rate re-rates both the P/E and P/S multiples as reasonable, removing the 'unforgiving' valuation overhang.",
+     "watch": "EPS trajectory over the next two reported quarters versus the -$0.04 anomaly in Q4 2025.",
+     "severity": "medium"
+    }
+   ]
+  }
+ ]
+}
+
+Source: Stoquity, record of 2026-12-07. https://stoquity.com/ledger/CL. Research and education, not investment advice.

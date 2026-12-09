@@ -1,0 +1,68 @@
+{
+ "current": {
+  "written": "2026-11-22",
+  "rating_date": "2026-11-20",
+  "rating": "Positive",
+  "author": {
+   "label": "Atlas"
+  },
+  "why_chosen": "It was the most skeptical of this company’s next quarter, averaging 70% across the open forecasts.",
+  "headline": "Revenue growth decelerates below 15% as semiconductor cycle peaks, crushing 40x multiple",
+  "most_likely": "The base-effect trap is most likely. With comparisons now against $3.62B and $4.02B quarters, sustaining 15% growth demands continued volume expansion into an already-recovered cycle. Any inventory digestion by industrial customers triggers the break condition within two quarters.",
+  "attacks": [
+   {
+    "targets": "revenue growth decelerating below 15% year-over-year in two consecutive quarters",
+    "argument": "The base effect works against ADI mechanically. The easiest comparisons are now behind it — the August 2026 quarter already posted $4.02B against a depressed $2.88B. As the prior-year bar rises sharply, hitting 15% growth requires sustaining near-peak absolute revenue levels. Any demand softness in industrial or automotive snaps the growth rate below the break condition fast.",
+    "watch": "Year-over-year revenue growth in the two quarters following November 2026; watch for sub-15% in back-to-back prints.",
+    "severity": "high"
+   },
+   {
+    "targets": "40 times trailing earnings carries no valuation cushion; multiple leaves limited cushion if momentum slows",
+    "argument": "At 40.5x trailing P/E and a 2.9% FCQ yield, the stock prices in continued high growth. If revenue growth merely slows — not reverses — EPS estimates get cut, the trailing multiple expands further at the same price, and the multiple re-rates downward simultaneously. That double compression can deliver large losses even without a recession.",
+    "watch": "Analyst consensus EPS revisions for fiscal 2027; a downward revision cycle signals multiple compression is starting.",
+    "severity": "high"
+   },
+   {
+    "targets": "operating margin retreats below 28% for two consecutive quarters",
+    "argument": "Operating margin at 35.5% reflects full fixed-cost absorption at $4B quarterly revenue. If revenue growth stalls and revenue plateaus or dips, the same fixed-cost base compresses margins quickly. Net debt of $4.61B with ongoing interest expense means earnings leverage cuts both ways — a revenue plateau hits operating income and net income harder than it appears at peak margins.",
+    "watch": "Reported operating margin each quarter; watch for sequential margin contraction beginning in the November 2026 report.",
+    "severity": "medium"
+   }
+  ]
+ },
+ "earlier": [
+  {
+   "written": "2026-11-22",
+   "rating_date": "2026-08-20",
+   "rating": "Neutral",
+   "author": {
+    "label": "Bridge"
+   },
+   "why_chosen": "Its probabilities for the next quarter (average 91%) were furthest from the other two models’.",
+   "headline": "Shares outperform materially because stale annual figures masked surging 39.6% revenue growth and a 40.5x P/E.",
+   "most_likely": "The first attack is most likely because it relies on reported reality rather than conjecture: accelerating quarterly revenue growth peaking at 39.6% on $4.02B in sales already exceeds the 20% bull-case threshold while shares sit down at $345.92.",
+   "attacks": [
+    {
+     "targets": "revenue growth accelerates above 20%... and free cash flow rises above $5.0B",
+     "argument": "Shares outperformed materially because the upside break condition was already underway. Quarterly revenue growth accelerated from 25.9% to 30.4%, 37.2%, and 39.6% year-over-year through 2026-08-01, reaching $4.02B. Anchoring on the older 16.9% annual rate blinded the thesis to a runaway upcycle driving trailing free cash flow past $5.0B.",
+     "watch": "Quarterly year-over-year revenue growth remaining above 20% and trailing four-quarter free cash flow surpassing $5.0B.",
+     "severity": "high"
+    },
+    {
+     "targets": "headline P/E of 81.2x... and a 2.4% FCF yield leave the setup balanced",
+     "argument": "The stock rallied hard because valuation was far cheaper than stated. Surging quarterly EPS of $2.40 and $2.74, paired with the price pullback from $370.24 to $345.92, compressed the P/E to 40.5x and lifted free cash flow yield to 2.9%, creating clear upside skew rather than a full price.",
+     "watch": "Trailing P/E holding near or below 40.5x and free cash flow yield staying above 2.4% in upcoming reports.",
+     "severity": "high"
+    },
+    {
+     "targets": "Net margin of 20.6%... gives the multiple less cover than it appears",
+     "argument": "GAAP profitability expanded rapidly instead of stalling. As quarterly revenue climbed from $2.44B on 2024-11-02 to $4.02B on 2026-08-01, EPS jumped from $0.96 to $2.74 and operating margin reached 35.5%. Fixed intangible amortization shrank relative to sales, turning a perceived GAAP burden into rapid earnings leverage.",
+     "watch": "Operating margin holding at or above 35.5% and GAAP net margin expanding past 20.6% in upcoming 10-Q filings.",
+     "severity": "medium"
+    }
+   ]
+  }
+ ]
+}
+
+Source: Stoquity, record of 2026-12-07. https://stoquity.com/ledger/ADI. Research and education, not investment advice.

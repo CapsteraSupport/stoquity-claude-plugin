@@ -1,0 +1,1 @@
+Error: A free account covers three different companies a day; it resets at 00:00 UTC. The sandbox companies (CL, ADI, CPRT, MSFT, JPM) do not count. Plans are described at https://stoquity.com/plans.

@@ -1,0 +1,10 @@
+{
+ "ticker": "CPRT",
+ "name": "Copart",
+ "sector": "Industrials",
+ "rating": "Neutral",
+ "rating_date": "2026-11-20",
+ "url": "https://stoquity.com/ledger/CPRT"
+}
+
+Source: Stoquity, record of 2026-12-07. https://stoquity.com/ledger/CPRT. Research and education, not investment advice.

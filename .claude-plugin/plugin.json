@@ -1,0 +1,23 @@
+{
+  "name": "stoquity",
+  "displayName": "Stoquity",
+  "version": "1.0.1",
+  "description": "Research large US companies from the Stoquity Research Ledger: ratings with what would prove them wrong, three-model earnings forecasts, pre-mortems and SEC-filed figures, each with its source and date.",
+  "author": {
+    "name": "Stoquity",
+    "url": "https://stoquity.com"
+  },
+  "homepage": "https://stoquity.com/claude",
+  "license": "Proprietary",
+  "keywords": [
+    "stocks",
+    "equity research",
+    "SEC filings",
+    "earnings",
+    "investing"
+  ],
+  "documentationUrl": "https://stoquity.com/claude",
+  "supportUrl": "https://stoquity.com/contact",
+  "privacyPolicyUrl": "https://stoquity.com/privacy",
+  "termsOfServiceUrl": "https://stoquity.com/terms/api"
+}
